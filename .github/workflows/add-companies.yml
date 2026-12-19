@@ -3,8 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       names:
-        description: "Company names, comma separated"
-        required: true
+        description: "Company names, comma separated (leave empty to check candidates.txt)"
+        required: false
+        default: ""
 permissions: {contents: write}
 jobs:
   add:
@@ -18,5 +19,5 @@ jobs:
           NAMES: ${{ inputs.names }}
       - run: |
           git config user.name "career-radar"; git config user.email "bot@users.noreply.github.com"
-          git add companies.json
+          git add companies.json probed.json
           git diff --cached --quiet || (git commit -m "add companies" && git pull --rebase && git push)

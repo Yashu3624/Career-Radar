@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Career Radar fetcher: public Greenhouse/Lever/Ashby APIs -> data/jobs.json. Stdlib only."""
+from concurrent.futures import ThreadPoolExecutor
 import os, json, re, sys, hashlib, urllib.request, urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
@@ -192,24 +193,27 @@ def run(sources=SOURCES, companies=None):
     db = json.loads(JOBS.read_text()) if JOBS.exists() else {}
     by_url = {canon(v["url"]): k for k, v in db.items()}
     errors, seen, seen_raw, new = [], set(), set(), 0
-    for src, slugs in companies.items():
-        for slug in slugs:
-            try: raw = list(sources[src](slug))
-            except Exception as e: errors.append({"source": src, "company": slug, "error": str(e)[:120]}); continue
-            for j in raw:
-                rid = by_url.get(canon(j["url"])) or next((k for k, v in db.items() if v.get("dedupe")==key(j)), f"{src}:{slug}:{j['id']}")
-                a = analyze(j)
-                if not a: seen_raw.add(rid); continue
-                seen.add(rid)
-                if src in NO_CLOSE and rid in db and not db[rid].get("source","").startswith("Adzuna"): continue  # keep direct company link
-                rec = dict(job_id=j["id"], company=j["company"], title=j["title"], location=j["location"], work_mode=a["mode"],
-                    experience=a["experience"], salary=j["salary"], posted=j["posted"], description=j["desc"][:6000],
-                    required_skills=a["req_skills"], matching_skills=a["matching"], missing_required=a["missing_required"],
-                    missing_preferred=a["missing_preferred"], score=a["score"], band=band(a["score"]), why=a["why"]+(" (aggregator listing: short description, check details on the posting)" if src in NO_CLOSE else ""),
-                    deadline=j["deadline"], url=j["url"], source=SRC_LABEL.get(src, src.title()+" (company board)"), dedupe=key(j))
-                if rid in db: rec["first_seen"] = db[rid]["first_seen"]
-                else: rec["first_seen"] = now; new += 1
-                db[rid] = {**db.get(rid, {}), **rec, "closed": False, "closed_at": None, "hidden": False}
+    def work(t):
+        try: return t, list(sources[t[0]](t[1])), None
+        except Exception as e: return t, None, str(e)[:120]
+    tasks = [(s_, sl) for s_, sls in companies.items() for sl in sls]
+    with ThreadPoolExecutor(16) as ex: fetched = list(ex.map(work, tasks))
+    for (src, slug), raw, err in fetched:
+        if err: errors.append({"source": src, "company": slug, "error": err}); continue
+        for j in raw:
+            rid = by_url.get(canon(j["url"])) or next((k for k, v in db.items() if v.get("dedupe")==key(j)), f"{src}:{slug}:{j['id']}")
+            a = analyze(j)
+            if not a: seen_raw.add(rid); continue
+            seen.add(rid)
+            if src in NO_CLOSE and rid in db and not db[rid].get("source","").startswith("Adzuna"): continue  # keep direct company link
+            rec = dict(job_id=j["id"], company=j["company"], title=j["title"], location=j["location"], work_mode=a["mode"],
+                experience=a["experience"], salary=j["salary"], posted=j["posted"], description=j["desc"][:6000],
+                required_skills=a["req_skills"], matching_skills=a["matching"], missing_required=a["missing_required"],
+                missing_preferred=a["missing_preferred"], score=a["score"], band=band(a["score"]), why=a["why"]+(" (aggregator listing: short description, check details on the posting)" if src in NO_CLOSE else ""),
+                deadline=j["deadline"], url=j["url"], source=SRC_LABEL.get(src, src.title()+" (company board)"), dedupe=key(j))
+            if rid in db: rec["first_seen"] = db[rid]["first_seen"]
+            else: rec["first_seen"] = now; new += 1
+            db[rid] = {**db.get(rid, {}), **rec, "closed": False, "closed_at": None, "hidden": False}
     ok_sources = {(e["source"], e["company"]) for e in errors}
     for rid in seen_raw:
         if rid in db: db[rid]["hidden"] = True
