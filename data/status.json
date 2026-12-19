@@ -1,44 +1,14 @@
 {
- "last_success": "2026-12-19T11:33:54.812548+00:00",
+ "last_success": "2026-12-19T11:53:27.193931+00:00",
  "source_errors": [
-  {
-   "source": "greenhouse",
-   "company": "postman",
-   "error": "HTTP Error 404: Not Found"
-  },
-  {
-   "source": "greenhouse",
-   "company": "phonepe",
-   "error": "HTTP Error 404: Not Found"
-  },
-  {
-   "source": "greenhouse",
-   "company": "dream11",
-   "error": "HTTP Error 404: Not Found"
-  },
-  {
-   "source": "greenhouse",
-   "company": "browserstack",
-   "error": "HTTP Error 404: Not Found"
-  },
-  {
-   "source": "greenhouse",
-   "company": "freshworks",
-   "error": "HTTP Error 404: Not Found"
-  },
-  {
-   "source": "lever",
-   "company": "swiggy",
-   "error": "HTTP Error 404: Not Found"
-  },
   {
    "source": "lever",
    "company": "upgrad",
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "new_jobs": 171,
- "total": 171,
- "open": 171,
+ "new_jobs": 0,
+ "total": 139,
+ "open": 116,
  "next_run_note": "Scheduled every 30 minutes by GitHub Actions (best-effort timing)"
 }
