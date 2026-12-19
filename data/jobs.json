@@ -71,7 +71,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "greenhouse:rubrik:8273724": {
   "job_id": "8273717",
@@ -517,7 +517,7 @@
   "missing_preferred": [],
   "score": 65,
   "band": "Potential",
-  "why": "matches required skills: AI Agents, AWS, CI/CD, JavaScript, Microservices, Python, REST APIs, SQL, TypeScript; in preferred city (Bangalore)",
+  "why": "stretch role: asks 5-8 years but your skills match strongly; matches required skills: AI Agents, AWS, CI/CD, JavaScript, Microservices, Python, REST APIs, SQL, TypeScript; in preferred city (Bangalore)",
   "deadline": "Not Disclosed",
   "url": "https://www.rubrik.com/company/careers/departments/job.8377184?gh_jid=8377184",
   "source": "Greenhouse (company board)",
@@ -999,43 +999,50 @@
   "closed_at": "2026-12-19T11:53:27.193931+00:00"
  },
  "greenhouse:databricks:8788176002": {
-  "job_id": "8886944002",
+  "job_id": "8679982002",
   "company": "Databricks",
-  "title": "Solutions Engineer",
-  "location": "Chicago, Illinois",
-  "work_mode": "On-site",
-  "experience": "2+ years",
+  "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
+  "location": "Bengaluru, India",
+  "work_mode": "Not Disclosed",
+  "experience": "5+ years",
   "salary": "Not Disclosed",
-  "posted": "2026-10-15T10:51:35-04:00",
-  "description": "FEQ128R31 Solutions Engineer At Databricks, our core values drive everything we do; a culture of proactiveness and a customer-first mindset fuels our mission to create a unified platform that makes AI and data analytics accessible to everyone in their own context. This role is part of our programmatic effort to develop promising field engineers\u2014offering a launchpad for the next generation of data leaders . We aim to build leaders who will drive both data and business strategy for our customers, leading the front lines of Databricks growth as well. With our Data Intelligence Platform, we make it easy to turn insights into action while encouraging creativity, experimentation, and continuous improvement. You\u2019ll play a key role in this mission, building upon your emerging technical skills in the area of solutions engineering, learn how to apply them in the Databricks platform and show customers how to tackle real-world data challenges. Solutions engineers go further than telling them what's possible; they build working prototypes and advise customer teams on how to get to production. You\u2019ll join a collaborative, customer-obsessed team that thrives on innovation to help customers reach their goals. Come help us change how the world works with data\u2014and shape your future while you're at it! This will be an in-office role and candidates must be based in Chicago, IL. Relocation assistance will not be provided. Recent graduate?: We\u2019d love for you to explore our current internship openings on our careers page and submit your application for our roles designed for new college graduates. More About Databricks YouTube The impact you will have: Form successful relationships with customers throughout your assigned territory, providing technical and business value to Databricks customers in collaboration with Account Executives. Operate as an expert in AI and data analytics to excite customers about Databricks. You will develop into a \u2018champion\u2019 and trusted advisor on multiple areas of architecture, design, and implementation to lead to the successful adoption of the Databricks data and AI platform. Adopt a builder-first approach: move quickly from customer problem to working prototype by writing code, building demos, and creating reusable assets that accelerate customer outcomes. Use AI tools to increase your productivity and drive innovation. Scale best practices in your field and support customers by authoring reference architectures, how-tos, demo applications, and help build the Databricks community in your region by leading workshops, seminars, and meet-ups. Grow your knowledge and expertise to the level of a technical and/or industry specialist. What we look for: The ideal candidate has 2+ years of technical experience in a customer-facing solutions engineering role. Bachelor's degree in Computer Science, Data Science, Information Systems, Engineering, or equivalent experience through work experience Demonstrates a builder mindset: preference for hands-on prototyping and learning-by-doing, with comfort using AI-assisted development tools to move faster Hands-on experience with Python, Java, or Scala, and proficiency in SQL Experience with Big Data technologies (Ex: Spark, Hadoop, Kafka) and architectures is a plus Aptitude to interact with customers confidently and professionally Can meet expectations for technical training and role-specific outcomes within 6 months of hire About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide \u2014 including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 \u2014 rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram . Benefits At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here . Our Commitment to Diversity and Inclusion At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics. Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.",
+  "posted": "2026-08-20T22:36:37-04:00",
+  "description": "GAQ226R75 About the Role We are looking for a Senior Full Stack Developer to design, build, and deploy modern, scalable AI agents and applications that leverage Large Language Models (LLMs). This role requires a strong focus on end-to-end agent development, including building a high-performance React frontend, designing the agentic logic in Python, integrating with backend services, and ensuring production readiness. Key Responsibilities: Design, develop, and deploy AI agents for business-critical workflows, with a focus on LLM orchestration and tooling. Implement complex agentic behaviours using frameworks like LangChain or LangGraph, including ReAct loops for reasoning and action. Design and develop a high-performance React application for the agent's user interface. Collaborate with backend teams to integrate APIs and services, and build tools for agents. Work with middleware (Python/Node.js) to orchestrate agent calls and data flow. Implement comprehensive observability and tracing for agent runs and system performance. Build reusable, scalable UI components. Optimise application performance, responsiveness, and scalability. Participate in architectural discussions and contribute to solution design. Write clean, maintainable, and testable code with proper documentation. Required Skills & Experience 5+ years of experience in full-stack development, with strong expertise in Python and React.js . Proven experience in designing, building, and deploying at least 1 production-deployed AI agent or LLM application . Deep expertise in LLM orchestration, prompt engineering, and utilizing tools/plugins to extend agent capabilities. Experience with agent frameworks like LangChain or LangGraph , including implementing reasoning patterns like the ReAct loop . Experience with observability, logging, and tracing for AI agents. Experience building large-scale, enterprise-grade applications. Strong experience with API integration (REST/GraphQL). Experience working in Agile/Scrum environments. Strong problem-solving and system design skills Ability to work across frontend and backend integration layers Ownership mindset with attention to detail Good communication and collaboration skills Preferred / Good to Have Experience with Node.js or Python for middleware development Understanding of Salesforce APIs (REST, Apex, RLM/CPQ) Experience with event-driven architectures (webhooks, CDC, async processing) Knowledge of CI/CD pipelines and DevOps practices Experience with Databricks platform and Mosaic AI About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide \u2014 including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 \u2014 rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram . Benefits At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here . Our Commitment to Diversity and Inclusion At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics. Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.",
   "required_skills": [
-   "Go",
-   "Java",
-   "Kafka",
+   "AI Agents",
+   "GraphQL",
+   "LLM",
+   "LangChain",
+   "Node.js",
+   "Prompt Engineering",
    "Python",
-   "SQL",
-   "Scala",
-   "Spark"
+   "REST APIs",
+   "React",
+   "System Design"
   ],
   "matching_skills": [
-   "Java",
+   "AI Agents",
+   "CI/CD",
+   "GraphQL",
+   "LLM",
+   "Node.js",
+   "Prompt Engineering",
    "Python",
-   "SQL"
+   "REST APIs",
+   "React",
+   "System Design"
   ],
   "missing_required": [
-   "Go",
-   "Kafka",
-   "Scala",
-   "Spark"
+   "LangChain"
   ],
   "missing_preferred": [],
-  "score": 50,
-  "band": "Low",
-  "why": "matches required skills: Java, Python, SQL; experience ask (2+ years) fits; mentions visa/relocation support",
+  "score": 79,
+  "band": "Strong",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: AI Agents, GraphQL, LLM, Node.js, Prompt Engineering, Python, REST APIs, React, System Design; in preferred city (Bengaluru)",
   "deadline": "Not Disclosed",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8886944002",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
   "source": "Greenhouse (company board)",
-  "dedupe": "7e3ed41b6517612e",
+  "dedupe": "90c3583543a7780b",
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
@@ -1784,16 +1791,17 @@
   "closed_at": "2026-12-19T11:53:27.193931+00:00"
  },
  "greenhouse:mongodb:8205430": {
-  "job_id": "8205430",
+  "job_id": "8007613",
   "company": "MongoDB",
-  "title": "Technical Services Engineer (Weekend working)",
+  "title": "Technical Services Engineer",
   "location": "Bengaluru",
   "work_mode": "Hybrid",
-  "experience": "4+ years",
+  "experience": "Not Disclosed",
   "salary": "Not Disclosed",
-  "posted": "2026-09-24T01:54:52-04:00",
-  "description": "MongoDB Technical Services Engineers use their exceptional problem solving and customer service skills, along with their deep technical experience, to advise customers and to solve their complex MongoDB problems. Technical Service Engineers are experts in the entire MongoDB ecosystem - database server, drivers, cloud and infrastructure. This also includes services such as Atlas (database as a service), or Cloud Manager (which helps customers with automation, backup and monitoring of their MongoDB systems). Our engineers combine their MongoDB expertise with passion, initiative, teamwork and a great sense of humor to help our customers to be successful with MongoDB. We are looking to speak to candidates who are based in Bengaluru for our hybrid working model. Cool things you\u2019ll do You'll be working alongside our largest customers, solving their complex challenges - resolving questions on architecture, performance, recovery, security, and everything in between. You'll be an expert resource on best practices in running MongoDB at scale, whatever that scale may be. You'll be an advocate for customers' needs - interfacing with our product management and development teams on their behalf. And you'll contribute to internal projects, including software development of support tools for performance, benchmarking, and diagnostics. As an ideal candidate, you will have We consider all candidates with an eye for those who are self taught, curious, and multi-faceted. Our ideal ATSE II candidate should have: 4+ years of relevant experience Strong understanding and grasp of the following areas Systems administration Troubleshooting Systems Scalable and Highly available distributed systems Network Administration Application Architecture Data architecture and design Understanding of database architecture and administration Experience in performance tuning and benchmarking Previous experience in technical support A B.Tech / B.S. or equivalent work experience Nice to have Comfortable with modern AI concepts and proficient in using AI-assisted tools to accelerate troubleshooting and enhance day-to-day technical support workflows . Knowledge on one or more of Java, Python, Ruby, C, C++, C#, Javascript, node.js, Go, PHP, or Perl It\u2019s crucial for every candidate that they can check off all of these boxes Excellent communication skills, both written and verbal Genuine desire to help people Uncontrollable urge to investigate and solve problems, with advanced diagnostic and troubleshooting skills Ability to think on your feet, remain calm under pressure and solve problems in real-time Desire and ability to rapidly learn a wide variety of new technical skills Strong teamwork: willingness and ability to get help from team members when required, and the good judgment to know when to seek help Success Measures In 3 months, you\u2019ll have gained a deep understanding of MongoDB and its ecosystem. You will complete New Hire Training. In 6 months, you will be comfortable working frontline with our customers. You will also complete the MongoDB Certified DBA Associate exam. In 12 months, you will work on gaining expertise to be a part of a technical experts group within the MongoDB ecosystem and will be helping your peer engineers in advance diagnostics. Also, you will be encouraged to handle technical escalations independently. About MongoDB MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB\u2019s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure. With offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we\u2019re powering the next era of software. Our compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It\u2019s what makes us MongoDB. To drive the personal growth and business impact of our employees, we\u2019re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy , we value our employees\u2019 wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it\u2019s like to work at MongoDB , and help us make an impact on the world! MongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter. MongoDB is an equal opportunities employer. Requisition ID 3273551307",
+  "posted": "2026-06-23T05:26:46-04:00",
+  "description": "MongoDB Technical Services Engineers use their exceptional problem solving and customer service skills, along with their deep technical experience, to advise customers and to solve their complex MongoDB problems. Technical Service Engineers are experts in the entire MongoDB ecosystem - database server, drivers, cloud and infrastructure. This also includes services such as Atlas (database as a service), or Cloud Manager (which helps customers with automation, backup and monitoring of their MongoDB systems). Our engineers combine their MongoDB expertise with passion, initiative, teamwork and a great sense of humor to help our customers to be successful with MongoDB. We are looking to speak to candidates who are based in Bengaluru for our hybrid working model. Cool things you\u2019ll do You'll be working alongside our largest customers, solving their complex challenges - resolving questions on architecture, performance, recovery, security, and everything in between. You'll be an expert resource on best practices in running MongoDB at scale, whatever that scale may be. You'll be an advocate for customers' needs - interfacing with our product management and development teams on their behalf. And you'll contribute to internal projects, including software development of support tools for performance, benchmarking, and diagnostics. As an ideal candidate, you will have We consider all candidates with an eye for those who are self taught, curious, and multi-faceted. Our ideal TSE candidate should also have 6 plus years of experience Systems engineering experience, including Linux performance, memory management, I/O tuning, configuration, security, Storage, networking, clusters, and troubleshooting Should have a good understanding of Networking concepts and protocols (DNS, TCP/IP, SSL/TLS, etc.) Broad awareness of customer workloads and use cases, including performance, availability, and scalability Experience analyzing issues holistically, from the application tier through the database, down to the storage Nice to have Comfortable with modern AI concepts and proficient in using AI-assisted tools to accelerate troubleshooting and enhance day-to-day technical support workflows . Experience on one or more of Java, Python, Ruby, C, C++, C#, Javascript, node.js, Go, PHP, or Perl It\u2019s crucial for every candidate that they can check off all of these boxes Excellent communication skills, both written and verbal Genuine desire to help people Uncontrollable urge to investigate and solve problems, with advanced diagnostic and troubleshooting skills Ability to think on your feet, remain calm under pressure and solve problems in real-time Desire and ability to rapidly learn a wide variety of new technical skills Strong teamwork: willingness and ability to get help from team members when required, and the good judgment to know when to seek help Success Measures In 3 months, you\u2019ll have gained a deep understanding of MongoDB and its ecosystem. You will complete New Hire Training In 6 months, you will be comfortable working frontline with our customers. You will also complete the MongoDB Certified DBA Associate exam. In 12 months, you will work on gaining expertise to be a part of a technical experts group within the MongoDB ecosystem and will be helping your peer engineers in advance diagnostics. Also, you will be encouraged to handle technical escalations independently About MongoDB MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB\u2019s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure. With offices worldwide and over 67,000 customers, including 75% of the Fortune 100 and AI-native startups, relying on MongoDB for their most important applications, we\u2019re powering the next era of software. Our compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It\u2019s what makes us MongoDB. To drive the personal growth and business impact of our employees, we\u2019re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy , we value our employees\u2019 wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it\u2019s like to work at MongoDB , and help us make an impact on the world! MongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter. MongoDB is an equal opportunities employer. Req ID - 2273472027",
   "required_skills": [
+   "Linux",
    "MongoDB"
   ],
   "matching_skills": [
@@ -1801,6 +1809,7 @@
    "C++",
    "Java",
    "JavaScript",
+   "Linux",
    "Node.js",
    "Python"
   ],
@@ -1815,13 +1824,13 @@
    "PHP",
    "Ruby"
   ],
-  "score": 37,
-  "band": "Low",
-  "why": "in preferred city (Bengaluru)",
+  "score": 64,
+  "band": "Potential",
+  "why": "matches required skills: Linux; in preferred city (Bengaluru)",
   "deadline": "Not Disclosed",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8205430",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8007613",
   "source": "Greenhouse (company board)",
-  "dedupe": "66f3398779a7c527",
+  "dedupe": "6011ca5b5a7d4b39",
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
@@ -2046,7 +2055,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "lever:paytm:e09a1fc4-47e2-4c49-b17e-6993b958d6ef": {
   "job_id": "e09a1fc4-47e2-4c49-b17e-6993b958d6ef",
@@ -2192,7 +2201,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:fc5bbc77-a30c-4e7a-9acc-8a2e748545b4": {
   "job_id": "fc5bbc77-a30c-4e7a-9acc-8a2e748545b4",
@@ -2501,7 +2510,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/b40efa93-da3c-4593-bc98-03d203cd0488",
   "source": "Ashby (company board)",
@@ -2537,7 +2546,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/9ddb1bd1-3ee0-4350-88f7-3710057b8c93",
   "source": "Ashby (company board)",
@@ -2658,7 +2667,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/05223b5a-5ff1-4fe7-9f97-4ef7fc68b8ef",
   "source": "Ashby (company board)",
@@ -2694,7 +2703,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/51b17595-3a70-43be-a333-3a3952303284",
   "source": "Ashby (company board)",
@@ -2762,7 +2771,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:020b2aae-8be0-408c-ab49-20eefa8541af": {
   "job_id": "020b2aae-8be0-408c-ab49-20eefa8541af",
@@ -3070,7 +3079,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:e6d5ca02-f30b-4ac5-a69d-c947efb430f9": {
   "job_id": "e6d5ca02-f30b-4ac5-a69d-c947efb430f9",
@@ -3140,7 +3149,7 @@
    "TensorFlow"
   ],
   "missing_preferred": [],
-  "score": 53,
+  "score": 45,
   "band": "Low",
   "why": "matches required skills: C++, Python; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
@@ -3445,7 +3454,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:0fc4742f-21f9-40a3-925e-adeb0a6920c1": {
   "job_id": "0fc4742f-21f9-40a3-925e-adeb0a6920c1",
@@ -3474,8 +3483,8 @@
    "Rust"
   ],
   "missing_preferred": [],
-  "score": 61,
-  "band": "Potential",
+  "score": 53,
+  "band": "Low",
   "why": "matches required skills: C++, Linux, Python; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/0fc4742f-21f9-40a3-925e-adeb0a6920c1",
@@ -3596,7 +3605,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/9e39d642-6c78-4c21-bc86-49b1773c933c",
   "source": "Ashby (company board)",
@@ -3696,7 +3705,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/4c078f82-93b9-427c-8fd8-95de198884b4",
   "source": "Ashby (company board)",
@@ -3779,7 +3788,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:4acc3515-887f-4bc9-8c2a-00f36ae480c3": {
   "job_id": "4acc3515-887f-4bc9-8c2a-00f36ae480c3",
@@ -3802,8 +3811,8 @@
    "Machine Learning"
   ],
   "missing_preferred": [],
-  "score": 57,
-  "band": "Potential",
+  "score": 49,
+  "band": "Low",
   "why": "matches required skills: AI Agents; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3",
@@ -3842,7 +3851,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:3fe77c71-1f20-45b5-8291-62f0d2104989": {
   "job_id": "3fe77c71-1f20-45b5-8291-62f0d2104989",
@@ -3922,7 +3931,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:b43339a1-e830-4761-a193-3438f34f9ebb": {
   "job_id": "b43339a1-e830-4761-a193-3438f34f9ebb",
@@ -3950,7 +3959,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/b43339a1-e830-4761-a193-3438f34f9ebb",
   "source": "Ashby (company board)",
@@ -4022,7 +4031,7 @@
   "missing_preferred": [],
   "score": 70,
   "band": "Strong",
-  "why": "matches required skills: AI Agents, CI/CD, JavaScript, Python; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: AI Agents, CI/CD, JavaScript, Python; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/29f15e50-1611-4256-afad-03b7df0b7aa7",
   "source": "Ashby (company board)",
@@ -4058,7 +4067,7 @@
   "missing_preferred": [],
   "score": 70,
   "band": "Strong",
-  "why": "matches required skills: AI Agents, CI/CD, JavaScript, Python; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: AI Agents, CI/CD, JavaScript, Python; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/1328e781-c66c-4f71-8eb0-6c684273833b",
   "source": "Ashby (company board)",
@@ -4172,7 +4181,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:596e543a-0ab9-471e-a1ff-40fd55c74fce": {
   "job_id": "596e543a-0ab9-471e-a1ff-40fd55c74fce",
@@ -4260,7 +4269,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:067788c8-505b-4296-bc05-d5699cb87a1f": {
   "job_id": "067788c8-505b-4296-bc05-d5699cb87a1f",
@@ -4288,7 +4297,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/067788c8-505b-4296-bc05-d5699cb87a1f",
   "source": "Ashby (company board)",
@@ -4324,7 +4333,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, TypeScript; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 4+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, TypeScript; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/ee6b7ece-ffcb-4546-8b4c-ef755ec21c14",
   "source": "Ashby (company board)",
@@ -4503,7 +4512,7 @@
    "Machine Learning"
   ],
   "missing_preferred": [],
-  "score": 64,
+  "score": 56,
   "band": "Potential",
   "why": "matches required skills: AI Agents, LLM; mentions visa/relocation support",
   "deadline": "Not Disclosed",
@@ -4533,7 +4542,7 @@
    "Machine Learning"
   ],
   "missing_preferred": [],
-  "score": 37,
+  "score": 29,
   "band": "Low",
   "why": "mentions visa/relocation support",
   "deadline": "Not Disclosed",
@@ -4580,7 +4589,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:ecfe655c-1369-4bcd-aae0-4a3b75fdf61b": {
   "job_id": "ecfe655c-1369-4bcd-aae0-4a3b75fdf61b",
@@ -4600,8 +4609,8 @@
   ],
   "missing_required": [],
   "missing_preferred": [],
-  "score": 77,
-  "band": "Strong",
+  "score": 69,
+  "band": "Potential",
   "why": "matches required skills: AI Agents; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b",
@@ -4869,7 +4878,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/7f4c5eef-37f9-4454-a1fb-ef1e66b075d9",
   "source": "Ashby (company board)",
@@ -4905,7 +4914,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/967f94aa-1706-4dba-ac89-bfbc2c38b688",
   "source": "Ashby (company board)",
@@ -4949,7 +4958,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:14c5d693-7e85-4c26-8ca7-0b6f68fe6ace": {
   "job_id": "14c5d693-7e85-4c26-8ca7-0b6f68fe6ace",
@@ -4985,7 +4994,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:9471b38b-f65c-4a01-9626-bd33fca90f1d": {
   "job_id": "9471b38b-f65c-4a01-9626-bd33fca90f1d",
@@ -5013,7 +5022,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/9471b38b-f65c-4a01-9626-bd33fca90f1d",
   "source": "Ashby (company board)",
@@ -5085,7 +5094,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:73728d6c-8d8d-4aed-86c6-c2e73d9efec9": {
   "job_id": "73728d6c-8d8d-4aed-86c6-c2e73d9efec9",
@@ -5209,7 +5218,7 @@
   "missing_preferred": [],
   "score": 62,
   "band": "Potential",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/cf83e70e-6949-480f-ad97-df0f22cd0283",
   "source": "Ashby (company board)",
@@ -5319,7 +5328,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:d039c0ef-ab36-4d40-bc5e-5c70295b2eb7": {
   "job_id": "d039c0ef-ab36-4d40-bc5e-5c70295b2eb7",
@@ -5391,7 +5400,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:112e34f2-45da-4a08-adf4-cc29398938df": {
   "job_id": "112e34f2-45da-4a08-adf4-cc29398938df",
@@ -5603,7 +5612,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:783704d7-5afa-45aa-899b-1d6799f73004": {
   "job_id": "783704d7-5afa-45aa-899b-1d6799f73004",
@@ -5673,7 +5682,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:0cbc002e-bd6e-4aa3-9dbc-ed7fe59511ea": {
   "job_id": "0cbc002e-bd6e-4aa3-9dbc-ed7fe59511ea",
@@ -5710,7 +5719,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:a84e6109-142f-45ae-80e1-05811732cca1": {
   "job_id": "a84e6109-142f-45ae-80e1-05811732cca1",
@@ -5745,7 +5754,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:a12c3c93-51df-437d-862f-4892367fea32": {
   "job_id": "a12c3c93-51df-437d-862f-4892367fea32",
@@ -5775,7 +5784,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:218c0b55-53bd-4df6-805d-321a8c2e7db7": {
   "job_id": "218c0b55-53bd-4df6-805d-321a8c2e7db7",
@@ -5805,7 +5814,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:eb3b695e-6c60-4875-b8bc-8f4d5d8a9bbb": {
   "job_id": "eb3b695e-6c60-4875-b8bc-8f4d5d8a9bbb",
@@ -5835,7 +5844,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:28b4adae-e920-4de6-accf-78cb978558fa": {
   "job_id": "28b4adae-e920-4de6-accf-78cb978558fa",
@@ -5906,7 +5915,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:1af2996f-046c-466f-bf35-4b13da116af4": {
   "job_id": "f568de05-d557-4e70-aa12-256c637c7ef5",
@@ -5978,7 +5987,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:c7af5de8-ecd3-4d0e-99fb-72a8d81111e3": {
   "job_id": "c7af5de8-ecd3-4d0e-99fb-72a8d81111e3",
@@ -6004,7 +6013,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:f9818cd7-66b3-4d68-a354-868ea1ce976e": {
   "job_id": "f9818cd7-66b3-4d68-a354-868ea1ce976e",
@@ -6077,7 +6086,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:a49dc6f5-752e-4c4b-9e48-1e73d6981220": {
   "job_id": "a49dc6f5-752e-4c4b-9e48-1e73d6981220",
@@ -6111,7 +6120,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:445b8437-ce19-4344-8cd8-fafab39dda80": {
   "job_id": "445b8437-ce19-4344-8cd8-fafab39dda80",
@@ -6198,7 +6207,7 @@
   "matching_skills": [],
   "missing_required": [],
   "missing_preferred": [],
-  "score": 52,
+  "score": 44,
   "band": "Low",
   "why": "mentions visa/relocation support",
   "deadline": "Not Disclosed",
@@ -6239,7 +6248,7 @@
   "missing_preferred": [],
   "score": 54,
   "band": "Low",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149",
   "source": "Ashby (company board)",
@@ -6278,7 +6287,7 @@
   "missing_preferred": [],
   "score": 54,
   "band": "Low",
-  "why": "matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: JavaScript, LLM, Python, System Design; remote-friendly; mentions visa/relocation support",
   "deadline": "Not Disclosed",
   "url": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8",
   "source": "Ashby (company board)",
@@ -6316,7 +6325,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:bc226545-baad-4178-9896-8a5c2f4c30aa": {
   "job_id": "bc226545-baad-4178-9896-8a5c2f4c30aa",
@@ -6346,7 +6355,7 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "ashby:openai:9bd42fb4-5017-410e-bb3f-7b1e4636cdfb": {
   "job_id": "9bd42fb4-5017-410e-bb3f-7b1e4636cdfb",
@@ -6379,6 +6388,6 @@
   "first_seen": "2026-12-19T11:33:54.812548+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  }
 }
