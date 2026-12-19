@@ -21,6 +21,17 @@ OTHER_SKILLS = ["go","golang","rust","kotlin","swift","c#",".net","ruby","rails"
 ROLE_OK = re.compile(r"software|sde|backend|back-end|full.?stack|java|node|ai |ml |llm|generative|agent|platform|developer|engineer", re.I)
 ROLE_BAD = re.compile(r"senior|sr\.? |lead\b|architect|distinguished|fellow|\b(iii|iv)\b|director|vp |vice president|head of|principal|staff|manager|intern\b|internship|unpaid|sales|recruiter|designer|analyst|qa |sdet|embedded|hardware|security engineer|devops|sre", re.I)
 CITIES = ["hyderabad","bangalore","bengaluru","pune","chennai","gurgaon","gurugram","noida","mumbai"]
+def _profile():
+    f = ROOT/"profile.json"
+    return json.loads(f.read_text()) if f.exists() else {}
+P = _profile()
+MY_SKILLS = P.get("skills", MY_SKILLS); OTHER_SKILLS = P.get("other_skills", OTHER_SKILLS); CITIES = P.get("preferred_cities", CITIES)
+MAX_YEARS = P.get("max_years", 3)
+EXC = P.get("strong_match_exception", {"max_years": 5, "min_matched_skills": 4, "min_match_ratio": 0.7})
+def kw_re(words): return re.compile(r"(?<![a-z0-9])(?:"+"|".join(re.escape(w) for w in words)+r")(?![a-z0-9])", re.I) if words else re.compile(r"(?!x)x")
+ROLE_OK = kw_re(P["role_keywords"]) if "role_keywords" in P else ROLE_OK
+ROLE_BAD = kw_re(P["exclude_title_keywords"]) if "exclude_title_keywords" in P else ROLE_BAD
+ROLE_CORE = kw_re(P.get("core_role_keywords", ["sde","software engineer","backend","full stack","java","node","ai","llm","generative","agent"]))
 UA = {"User-Agent": "CareerRadar/1.0 (personal job tracker)"}
 
 def get(url):
@@ -109,11 +120,15 @@ def analyze(j):
         lo, hi = exp; exp_txt = f"{lo}-{hi} years" if hi else f"{lo}+ years"
         exp_pts = 20 if lo <= 1 else 16 if lo <= 2 else 11 if lo <= 3 else 5 if lo <= 5 else 0
     elif re.search(r"early career|new grad|associate|sde.?i\b|software engineer i\b|entry", title, re.I): exp_pts = 18
-    role = 20 if re.search(r"sde|software (development )?engineer|backend|full.?stack|java|node|ai|llm|generative|agent", title, re.I) else 12
+    role = 20 if ROLE_CORE.search(title) else 12
     loc_pts = 10 if pref_city or (remote and india) else 7 if india else 5 if intl_ok else 0
     score = round(min(100, skill+exp_pts+role+loc_pts))
-    if exp and exp[0] > 6: return None
-    why = []
+    stretch = ""
+    if exp and exp[0] > MAX_YEARS:
+        ratio = len(mine_req)/n_req if n_req else 0
+        if not (exp[0] <= EXC["max_years"] and len(mine_req) >= EXC["min_matched_skills"] and ratio >= EXC["min_match_ratio"]): return None
+        stretch = f"stretch role: asks {exp_txt} but your skills match strongly"
+    why = [stretch] if stretch else []
     if mine_req: why.append("matches required skills: "+", ".join(sorted(mine_req)))
     if exp and exp[0] <= 3: why.append(f"experience ask ({exp_txt}) fits")
     if pref_city: why.append(f"in preferred city ({pref_city.title()})")
