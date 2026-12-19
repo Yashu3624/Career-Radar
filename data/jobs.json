@@ -6389,5 +6389,497 @@
   "closed": false,
   "closed_at": null,
   "hidden": true
+ },
+ "greenhouse:okta:8377182": {
+  "job_id": "8377182",
+  "company": "Okta",
+  "title": "Demo Engineering Developer",
+  "location": "Bengaluru, India",
+  "work_mode": "On-site",
+  "experience": "5+ years",
+  "salary": "Not Disclosed",
+  "posted": "2026-11-16T05:54:53-05:00",
+  "description": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. About the Team & Impact At Okta, Demo Engineering bridges the gap between product innovation and go-to-market execution\u2014acting as a global force multiplier for our technical sales organization. We equip internal and partner Solution Engineers worldwide with the tools and environments needed to effortlessly demonstrate how Okta secures identities across workforces, customers, and AI agents. In this role, your code directly powers Okta\u2019s global sales engine. The demo architectures and interactive experiences you create will be leveraged by hundreds of field engineers across dozens of countries, influencing thousands of enterprise customer conversations. Operating within an engineering-first, collaborative culture focused on automation, modularity, and self-service, you will build the core platform that makes Okta\u2019s field teams faster, sharper, and more scalable. What You\u2019ll Do Architect Reusable Assets: Design and develop modular demo components and pre-configured product environments tailored to high-impact, solution-driven customer scenarios. Capture Field Insights: Partner closely with global field teams to gather \"Voice of the Customer\" feedback\u2014translating prospect expectations, preferences, and friction points into platform improvements. Drive Platform Adoption: Team up with Field Readiness to champion the Demo Platform and accelerate usage across the broader go-to-market organization. Measure & Optimize: Build telemetry, analytics, and reporting dashboards to monitor demo engagement and quantify field impact. Launch New Capabilities: Collaborate cross-functionally with Product Management and Core Engineering to build demo-ready experiences ahead of new product releases. Influence Product Roadmap: Represent field and customer insights during release planning to help shape future product direction. Enable the Field: Author clear technical walkthroughs, demonstration guides, and video tutorials to empower self-service adoption. What You Bring to the Table Education: Bachelor\u2019s degree in Computer Science/Engineering or equivalent practical experience. Industry Experience: 5+ years of hands-on software development experience building Enterprise SaaS solutions. Full-Stack & Cloud Expertise: Strong proficiency in React.js , Node.js , and AWS Serverless architectures (Lambda, DynamoDB, SQS, SNS). Multi-Tenant Architecture: Proven background designing and implementing multi-tenant systems with strict tenant isolation. DevOps & Automation: Practical experience with Infrastructure-as-Code (IaC) or automated configuration management tools. Identity & API Fluency: Solid experience integrating REST/GraphQL APIs with identity providers, backed by strong working knowledge of modern authentication and authorization standards ( OAuth 2.0, OIDC, SAML ). How You Work Globally Minded: Experienced in collaborating across time zones and supporting a distributed, international field organization. Proactive Builder: Self-driven and resourceful\u2014you spot gaps, propose solutions, and execute without needing micromanagement. Cross-Functional Connector: Energized by working at the intersection of Sales, Product, and Engineering. Systems Thinker: Capable of balancing fast-turnaround field requests with long-term architectural scalability and code reuse. Customer-Obsessed: Skilled at distilling qualitative customer and field feedback into concrete technical requirements. Bonus Points For Prior experience on a Demo Engineering, Technical Marketing, or Developer Relations team. Background in Presales, Solutions Engineering, or Customer-Facing Technical Consulting. Hands-on familiarity with Okta or Auth0 platforms. P19685_3616876 #LI-Onsite The Okta Experience Supporting Your Well-Being Driving Social Impact Developing Talent and Fostering Connection + Community We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one. Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws. If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please use this Form to request an accommodation. Notice for New York City Applicants & Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please click here to view our full NYC AEDT Notice.",
+  "required_skills": [
+   "AI Agents",
+   "AWS",
+   "Go",
+   "GraphQL",
+   "Node.js",
+   "REST APIs",
+   "React"
+  ],
+  "matching_skills": [
+   "AI Agents",
+   "AWS",
+   "GraphQL",
+   "Node.js",
+   "REST APIs",
+   "React"
+  ],
+  "missing_required": [
+   "Go"
+  ],
+  "missing_preferred": [
+   "Machine Learning"
+  ],
+  "score": 61,
+  "band": "Potential",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: AI Agents, AWS, GraphQL, Node.js, REST APIs, React; in preferred city (Bengaluru)",
+  "deadline": "Not Disclosed",
+  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8377182",
+  "source": "Greenhouse (company board)",
+  "dedupe": "4146595f74ad25ab",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:twilio:8414242": {
+  "job_id": "8028473",
+  "company": "Twilio",
+  "title": "Technical Support Engineer 2",
+  "location": "Remote - India",
+  "work_mode": "Remote",
+  "experience": "3+ years",
+  "salary": "Not Disclosed",
+  "posted": "2026-11-05T09:57:26-05:00",
+  "description": "Who we are At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you\u2019re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we\u2019re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio\u2019s next Technical Support Engineer 2. About the job This position is needed to support our customers\u2019 use of Twilio\u2019s Programmable Messaging product. This role will function as the voice of Twilio to our customers and partners and operate as a subject matter expert for Twilio\u2019s Programmable Messaging API. In addition, focus on providing friendly, professional customer service, while problem-solving and demonstrating a high competency in communicating complex technical issues to both technical and non-technical audiences via phone, email, and chat mediums. Advanced time management skills are able to work well under pressure, and are proficient at developing workflows to remain efficient at tasks while still following standard processes and procedures. Responsibilities In this role, you\u2019ll: Work on support cases submitted by Wholesale providers. Resolve complex customer requests Assist customers with troubleshooting message deliverability issues and manage escalations with our Carrier partners. Contribute to existing documentation including to correct errors, the elaboration of details, updates to current standards. Speak with a customer on the phone in order to troubleshoot support issues or address questions. Collaborate with your teammates and the Twilio Product and Engineering teams via Slack. File Jira\u2019s to report reproducible bugs and review our internal knowledge base to stay up to speed with industry shifts and standards. Work with your manager to surface customer problems to assist in process betterment. Qualifications Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table! *Required: Bachelor\u2019s degree or equivalent work experience 3+ years of experience in a client-facing technical role, preferably in supporting REST API or enterprise software Position requires flexibility in work schedule weekend, swing, and night shifts Positive attitude and ability to communicate with a wide array of stakeholders A firm understanding of the technology stacks common to the Web and telco ecosystem. Functional knowledge of general-purpose programming languages. Strong problem-solving and technical troubleshooting skills Ability to professionally and diplomatically address customer concerns and provide concise feedback. Ability to de-escalate tense/tough customer situations in a live environment. Excellent reading comprehension, listening, and writing skills. Desired: Previous exposure or knowledge of Twilio products. Coding experience in any language. (reading and debugging) Previous experience with JIRA or a similar ticketing system. Location This role will be remote and based in India (Karnataka, Maharashtra, Tamil Nadu, Telangana, Delhi) Travel We prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings. What We Offer Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location. . Twilio thinks big. Do you? We like to solve problems, take initiative, pitch in when needed, and are always up for trying new things. That's why we seek out colleagues who embody our values \u2014 something we call Twilio Magic . Additionally, we empower employees to build positive change in their communities by supporting their volunteering and donation efforts. So, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, please consider other open positions. . Stay alert to recruitment fraud We care about your safety. Scammers sometimes impersonate Twilio recruiters through fake job postings, emails, websites, or messages. Please ensure you are engaging with an official @ twilio.com email address. We will never ask for payment, gift cards, cryptocurrency, or banking information during the recruiting process. We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps. . Twilio is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal h",
+  "required_skills": [
+   "REST APIs"
+  ],
+  "matching_skills": [
+   "REST APIs"
+  ],
+  "missing_required": [],
+  "missing_preferred": [],
+  "score": 73,
+  "band": "Strong",
+  "why": "matches required skills: REST APIs; experience ask (3+ years) fits; remote-friendly",
+  "deadline": "Not Disclosed",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
+  "source": "Greenhouse (company board)",
+  "dedupe": "71fdcbf7fea6daeb",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:samsara:8393354": {
+  "job_id": "8393354",
+  "company": "Samsara",
+  "title": "Business Technology Engineer II",
+  "location": "Bengaluru - BLR2",
+  "work_mode": "On-site",
+  "experience": "1-3 years",
+  "salary": "Not Disclosed",
+  "posted": "2026-11-19T01:04:42-05:00",
+  "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About the role: In Samsara\u2019s Business Technology Core IT team, we work to deliver awesome systems, support, and experiences that enable our teams to be as impactful as possible. As a member of the team, you\u2019ll help own network technology and processes that enable our people to do their best work. We are responsible for identifying, designing, implementing, and supporting the applications and networks to create a streamlined experience for Samsarians. As a Network/Infrastructure Engineer on the team, you will work alongside our senior network engineers to help maintain, optimize, and troubleshoot our global on-premise network infrastructure, with a particular focus on our Cisco Meraki environment. This is a great opportunity for someone early to mid-career in network engineering to build hands-on expertise while learning from experienced mentors, all while helping ensure high availability and performance for a growing company. You will work closely with operations team members to operate, repair, and improve existing network infrastructure, including providing tier-1 and tier-2 support to other members of the Information Technology team and escalating more complex issues to senior engineers as needed. This role is based at our Bangalore office and requires on-site presence 2-3 days a week. You should apply if: You want to impact the industries that run our world: Your efforts will result in real-world impact helping to keep the lights on, get food into grocery stores, reduce emissions, and most importantly, ensure workers return home safely. You are the architect of your own career: If you put in the work, this role is a launchpad rather than your last stop at Samsara. You\u2019ll work alongside senior network engineers who will mentor you, and we\u2019ve built a culture that encourages rapid career development and countless opportunities to grow your networking craft in a hyper growth environment. You\u2019re energized by our opportunity: The vision we have to digitize large sectors of the global economy requires your full focus and best efforts to bring forth creative, ambitious ideas for our customers. You want to be with the best: At Samsara, we win together, celebrate together and support each other. You will be surrounded by a high-caliber team that will encourage you to do your best. Click here to learn about what we value at Samsara. In this role, you will: Configure, install, and maintain network hardware and software components, including Meraki switches, access points, and firewalls, under the guidance of senior network engineers. Perform hands-on troubleshooting and issue resolution for day-to-day network incidents, using the Meraki Dashboard, Wireshark, and packet captures to help identify root cause, escalating more complex issues to senior team members. Assist in developing and deploying network automation scripts and tools to enhance efficiency, partnering with senior engineers on more advanced automation projects. Support network maintenance activities including hardware and software upgrades, migrations, capacity upgrades, and decommissioning. Collaborate with other IT team members to integrate network systems with other applications and systems. Help build and maintain dashboards and reporting to monitor the health and performance of our network environments. Provide technical support and training to end-users as needed. Create and update documentation for network designs, best practices, and operational procedures. Support hardware lifecycle management, from procurement to decommissioning. Assist in system deployment and configuration for new projects or initiatives. Partner with vendors and service providers to help procure and maintain hardware and software. Participate in duty rotation of 7-day by 24-hour on-call support. Minimum requirements for the role: Bachelor's degree in Electrical Engineering, Computer Engineering, relevant technical field, or equivalent professional experience. 1-3 years of hands-on experience in network engineering, IT infrastructure, or a related technical role, with exposure to Cisco Meraki hardware. Hands-on familiarity with the Cisco Meraki platform, including configuring VLANs, SSIDs and wireless settings, group policies, and site-to-site VPN (Auto VPN) across MX, MS, and MR devices. Solid understanding of the OSI model and core TCP/IP networking concepts, including routing and switching fundamentals, DHCP, DNS, and QoS/DSCP. Ability to troubleshoot common network issues using the Meraki dashboard, packet captures, and tools like Wireshark, digging in before escalating more complex problems to senior engineers. Exposure to network monitoring and diagnostic tools (e.g., SolarWinds, LogicMonitor, PRTG, ELK, Meraki dashboard alerts and reporting, or similar). Comfortable learning and applying SD-WAN specific features such as firewall and content filtering rules and adaptive policy, with eagerness to grow into more advanced protocols ov",
+  "required_skills": [
+   "AWS",
+   "GCP"
+  ],
+  "matching_skills": [
+   "AWS"
+  ],
+  "missing_required": [
+   "GCP"
+  ],
+  "missing_preferred": [],
+  "score": 62,
+  "band": "Potential",
+  "why": "matches required skills: AWS; experience ask (1-3 years) fits; in preferred city (Bengaluru)",
+  "deadline": "Not Disclosed",
+  "url": "https://www.samsara.com/company/careers/roles/8393354?gh_jid=8393354",
+  "source": "Greenhouse (company board)",
+  "dedupe": "e4d96536f4add2ba",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:gitlab:8940982002": {
+  "job_id": "8940982002",
+  "company": "GitLab",
+  "title": "Enterprise Applications Developer, Enterprise AI",
+  "location": "Bangalore, India",
+  "work_mode": "Not Disclosed",
+  "experience": "Not Disclosed",
+  "salary": "Not Disclosed",
+  "posted": "2026-11-23T17:02:31-05:00",
+  "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As an Enterprise Application Developer at GitLab, you'll build and run the internal applications GitLab teams rely on to do their best work. You'll join Enterprise Application Development within Enterprise AI, reporting to the Senior Manager, Enterprise Application Development Engineering. You'll scope, design, build, and own software used right across the company, from the first conversation about a problem through to a running, well-maintained service. You'll be the end-to-end owner of the projects you take on, and that starts with understanding the system before reaching for the technology. You won't always have a product manager or designer alongside you, so you'll run discovery, close the gaps in requirements, and design the solution with senior engineers on hand for review and the trickier calls. You'll do it as part of an active, collaborative team that shares its standards, reviews each other's work, and owns the portfolio together. This is an AI-native, build-fast role: prototype to MVP in days, then the longer tail of work that takes an application from liked to loved. You'll also be Customer Zero for GitLab's own agentic development capabilities, feeding what you learn back to R&D. What you'll do Lead discovery for your projects. Work with business owners, functional partners, and other stakeholders to understand the real problem, agree the outcome, and confirm a custom application is the right answer. Scope it and close the gaps. Turn what you learn into clear requirements, and resolve gaps, contradictions, and unstated assumptions before they turn into rework. Know when a question needs someone else's decision. Design the solution. Architecture, data model, integrations, security, and how the application will be deployed and supported. Write it down, get it reviewed by senior engineers, and make the trade-offs explicit. Build fast, with quality. Go from idea to working prototype in days, with AI coding tools at the core of how you work, then iterate on real usage through MVP and beyond. Build to last. Make applications robust, maintainable, and extensible, with sound security, tested migrations, and a documented recovery path. The test: someone else on the team can support and extend your application while you're away. Own what you ship. Run your applications once they're live, including reliability, support, and ongoing improvement. Work within the team's standards, and contribute to them. Add the patterns, documentation, AGENTS.md files, and project Skills that help the whole team build and maintain more with less. What you'll bring Solid full-stack engineering. Production-quality software across the front end, back end, and data layer, with clean, well-tested code and good SQL and data modeling. Project ownership. A track record of taking scoped projects through to shipped, maintained software, and the confidence to define the parts nobody had defined yet. Growing design judgment. You think about architecture, data, and failure modes before you build, and you can explain your choices to engineers and non-engineers alike. AI-native development. You already build with AI coding tools, or you're clearly able and eager to get there fast, and you hold a high bar for quality however much of the code AI wrote. Integration skills. REST APIs, webhooks, and integration patterns that make systems talk to each other reliably. Clear communication. You can have a sensible conversation with a business partner, ask the questions that uncover what they need, and translate between technical and non-technical perspectives. Bias for shipping. You trade polish for pace when it's the right call, without letting quality rot. Preferred qualifications Experience with the GitLab platform and CI/CD workflows. Snowflake experience. Experience with low-code/no-code or orchestration tools alongside custom development. About the team Enterprise Application Development sits within Enterprise AI in GitLab's Enterprise Technology & AI organization. Application development and AI engineering work as one team, alongside Data & Insights and partners across the business. We value people who build with conviction, care about the long-term health of what they ship, and never stop learning. We work all-remote and asynchronously, guided by GitLab's operating principles: Speed with Quality, Ownership Mindset, and Customer Outcomes, built on a Culture of Excellence. How GitLab Supports Full-Time Employees Benefits to support your health, finances, and well-being Flexible Paid Time Off Team Member Resource Groups Equity Compensation & Employee Stock Purchase P",
+  "required_skills": [
+   "AI Agents",
+   "Go",
+   "REST APIs",
+   "SQL"
+  ],
+  "matching_skills": [
+   "AI Agents",
+   "CI/CD",
+   "REST APIs",
+   "SQL"
+  ],
+  "missing_required": [
+   "Go"
+  ],
+  "missing_preferred": [
+   "Snowflake"
+  ],
+  "score": 74,
+  "band": "Strong",
+  "why": "matches required skills: AI Agents, REST APIs, SQL; in preferred city (Bangalore)",
+  "deadline": "Not Disclosed",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+  "source": "Greenhouse (company board)",
+  "dedupe": "abe2609d5dd20fcf",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:gitlab:8970804002": {
+  "job_id": "8970804002",
+  "company": "GitLab",
+  "title": "Quality Assurance Engineer",
+  "location": "Bangalore, India",
+  "work_mode": "Not Disclosed",
+  "experience": "Not Disclosed",
+  "salary": "Not Disclosed",
+  "posted": "2026-12-09T05:42:50-05:00",
+  "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As a Quality Assurance Engineer in Enterprise Technology and AI, you\u2019ll help ensure changes are ready to release. You\u2019ll use hands-on functional testing and automation to verify that business workflows still work end to end. You\u2019ll work with program teams and business stakeholders to flag risks early and make it clear what you tested and what still needs attention. Where artificial intelligence (AI) tools help with testing, you\u2019ll review their outputs before relying on them. What you\u2019ll do Review business requirements, process flows, configuration changes, and acceptance criteria to flag gaps, dependencies, and risks early. Build and maintain test scenarios, cases, and data, prioritizing coverage based on the risks of each change or release. Run functional, regression, exploratory, role-based access, and integration tests. Check that workflows work end to end and that data stays consistent across systems. Build and maintain automated tests for user interfaces, application programming interfaces (APIs), and integrations using the team\u2019s established tools and frameworks. Document test results and evidence, report defects with clear steps to reproduce them, and work with business teams, business systems analysts, and developers to resolve issues and verify fixes. Keep test documentation current and accessible in qTest. Share how many of the planned high-risk workflows you\u2019ve tested, how many defects are still open, and what risks remain so teams can make release decisions asynchronously. Use AI-assisted tools where appropriate to design tests, analyze regressions and logs, and summarize defects. Verify their outputs and keep the work traceable and subject to human review. What you\u2019ll bring Hands-on experience with functional testing and test automation for enterprise business applications such as Salesforce, Zuora, or NetSuite. Experience validating end-to-end workflows across connected systems, including how integrations behave and whether data stays consistent. Ability to turn requirements into prioritized tests that cover expected behavior, failure cases, and edge cases. Familiarity with API testing and using logs or other evidence to investigate unexpected results. Clear written communication, including concise test documentation and defect reports that help others reproduce and resolve issues. A collaborative, detail-oriented approach to working with technical and non-technical partners. Experience using AI-assisted testing tools and verifying their outputs before relying on them. About the team Enterprise Technology supports GitLab\u2019s critical business applications, including Salesforce, Zuora, NetSuite, and related systems. You\u2019ll work with Enterprise Applications and partners across Sales, Marketing, Customer Experience, and Operations to deliver new capabilities while keeping production systems reliable, secure, and compliant. The team works remotely across regions and collaborates asynchronously, sharing progress and risks openly. How GitLab Supports Full-Time Employees Benefits to support your health, finances, and well-being Flexible Paid Time Off Team Member Resource Groups Equity Compensation & Employee Stock Purchase Plan Growth and Development Fund Parental Leave Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application. Country Hiring Guidelines: GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process. Privacy Policy: Please review our Recruitment Privacy Policy. Your privacy is important to us. GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab\u2019s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, prote",
+  "required_skills": [],
+  "matching_skills": [],
+  "missing_required": [],
+  "missing_preferred": [],
+  "score": 49,
+  "band": "Low",
+  "why": "in preferred city (Bangalore)",
+  "deadline": "Not Disclosed",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+  "source": "Greenhouse (company board)",
+  "dedupe": "c4b909d76550356c",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:gitlab:8867649002": {
+  "job_id": "8867649002",
+  "company": "GitLab",
+  "title": "Threat Research Engineer",
+  "location": "Bangalore, India",
+  "work_mode": "Not Disclosed",
+  "experience": "Not Disclosed",
+  "salary": "Not Disclosed",
+  "posted": "2026-10-15T10:29:47-04:00",
+  "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As an Threat Research Engineer at GitLab, you'll research emerging security threats and turn your findings into protection for GitLab customers. You'll investigate new attack surfaces, including AI coding agents, agent plugins, and package ecosystems, and build systems that help detect threats and improve vulnerability advisories. This is a full-stack role: you'll take an idea from the first research question to a working proof of concept, deploy it, and analyze the results yourself. Artificial intelligence (AI) is central to how we work. You'll use AI tools daily and build agentic workflows for research, analysis, and detection. What you'll do Research new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems. Find and responsibly disclose vulnerabilities in open source projects and developer tools. Analyze software supply chain incidents and events. Build AI-powered workflows and agents that automate research, analysis, and detection. Build and maintain the cloud-based systems behind our detection and advisory work. Improve the quality and coverage of our vulnerability and malware advisories. Write up your findings as blog posts and present them at conferences. Take part in on-call or operational support where your team\u2019s ownership model requires it. What you'll bring Hands-on security experience in research, malware analysis, penetration testing, or security tooling, with an understanding of package ecosystems and software supply chain attacks. Both a developer mindset and an adversarial mindset: you can build systems and think about how to break them. Demonstrated experience using AI in real work, such as building with large language model (LLM) application programming interfaces (APIs) or agent frameworks like LangChain, LangGraph, or agent software development kits (SDKs). Strong programming skills in Go or Python, with good software engineering practices, including testing, code review, continuous integration and continuous delivery (CI/CD), and writing maintainable code. Experience deploying and running production services on a public cloud. The ability to map attack vectors, explain trade-offs, and use data to move experiments forward, balancing quality, speed, and customer outcomes. Clear writing for engineers and a general audience, and keeping up with security and AI industry trends. Helpful, but not required: Google Cloud Platform (GCP); Common Vulnerabilities and Exposures (CVE) entries or published findings; research on AI agents, LLM applications, or Model Context Protocol (MCP) servers; blogs, talks, or open source security tools; Terraform or OpenTofu; databases or data pipelines at scale; reverse engineering. You don't need deep knowledge of compilers or static application security testing (SAST) engines. A high-level understanding is enough. About the team We're the Threat Research group. We maintain the GitLab Advisory Database, which powers GitLab's dependency scanning, and publish our findings on the Security Labs blog. Our work includes research on the Shai-Hulud npm worm and a critical remote code execution (RCE) vulnerability in Serena, a popular MCP coding agent. How GitLab Supports Full-Time Employees Benefits to support your health, finances, and well-being Flexible Paid Time Off Team Member Resource Groups Equity Compensation & Employee Stock Purchase Plan Growth and Development Fund Parental Leave Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application. Country Hiring Guidelines: GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process. Privacy Policy: Please review our Recruitment Privacy Policy. Your privacy is important to us. GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab\u2019s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity",
+  "required_skills": [
+   "AI Agents",
+   "CI/CD",
+   "GCP",
+   "Go",
+   "LLM",
+   "LangChain",
+   "MCP",
+   "Python",
+   "Terraform"
+  ],
+  "matching_skills": [
+   "AI Agents",
+   "CI/CD",
+   "LLM",
+   "MCP",
+   "Python"
+  ],
+  "missing_required": [
+   "GCP",
+   "Go",
+   "LangChain",
+   "Terraform"
+  ],
+  "missing_preferred": [],
+  "score": 56,
+  "band": "Potential",
+  "why": "matches required skills: AI Agents, CI/CD, LLM, MCP, Python; in preferred city (Bangalore)",
+  "deadline": "Not Disclosed",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
+  "source": "Greenhouse (company board)",
+  "dedupe": "376364f0d40119df",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:pinterest:8213988": {
+  "job_id": "8213988",
+  "company": "Pinterest",
+  "title": " Data Analytics Engineer II",
+  "location": "San Francisco, CA, US; Remote, US",
+  "work_mode": "Remote",
+  "experience": "2+ years",
+  "salary": "USD 123,696 - 254,667",
+  "posted": "2026-09-18T20:32:32-04:00",
+  "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It\u2019s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI. Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here . Job Title: Software Engineer II, Data Analytics and Engineering Intro: We\u2019re looking for a Software Engineer II, Data Analytics and Engineering to improve the quality, reliability and velocity of data science and product development at Pinterest. You\u2019ll build scalable data foundations, analytics tooling and analysis pipelines that enable trusted, self-service access to datasets, insights and metric investigations across cross-functional teams. What you\u2019ll do: Develop and document practical instrumentation and experimentation standards, then partner with product engineering teams to apply them to priority product development work. Build and improve scalable analysis pipelines and tooling that produce reliable insights at scale and strengthen understanding of key data structures and metrics. Create tools and processes that enable Data Scientists and Engineers to independently access trusted datasets, insights and metric definitions. Identify data quality and discoverability gaps, advocate for targeted improvements and contribute to reliable, well-governed data practices. Maintain clear documentation for tools, datasets, metrics and operating practices to make team data assets easier to use. Partner with Product, Engineering, Data Science, Data Engineering and Business Intelligence teams to communicate actionable insights and inform product improvements. Use AI to accelerate analysis, prototyping and iteration, while applying judgment and verification to ensure correctness, quality and responsible use. What we\u2019re looking for: Minimum of 2 years of experience delivering analytics engineering or data solutions in a fast-paced, data-driven environment. Experience using SQL and Python, R or a comparable programming language to work with large, high-dimensional datasets, including nested data structures, window functions, query optimization and data partitioning. Experience building and operating data workflows, including workflow orchestration, ETL/ELT pipelines and DAG dependencies across complex datasets. Experience translating open-ended partner needs into clear, impactful technical objectives and collaborating across Product, Engineering, Data Science, Data Engineering and Business Intelligence teams. Demonstrated ability to use AI to improve speed and quality in day-to-day engineering workflows. Strong track record of critically evaluating and verifying AI-assisted work through testing, data validation, source-checking or peer review. High integrity and ownership: you protect sensitive data, avoid over-reliance on AI and remain accountable for final decisions and deliverables. Bachelor\u2019s degree in a relevant field such as Computer Science, Statistics, Mathematics or a related discipline, or equivalent experience. Relocation Statement: This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model. In-Office Requirement Statement: We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role. This role will need to be in the office for in-person collaboration 1\u20132 times per month and therefore can be situated anywhere in the country. #LI-REMOTE #LI-AG8 At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise. Information regarding the culture at Pinterest and benefits available for this position can be found here . US based applicants only $123,696 \u2014 $254,667 USD Our Commitment to Inclusion: Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support. By submitting this application, I certify that all information submitted in",
+  "required_skills": [
+   "DSA",
+   "Python",
+   "SQL"
+  ],
+  "matching_skills": [
+   "DSA",
+   "Python",
+   "SQL"
+  ],
+  "missing_required": [],
+  "missing_preferred": [],
+  "score": 73,
+  "band": "Strong",
+  "why": "matches required skills: DSA, Python, SQL; experience ask (2+ years) fits; remote-friendly; mentions visa/relocation support",
+  "deadline": "Not Disclosed",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988",
+  "source": "Greenhouse (company board)",
+  "dedupe": "67170e2d661121d1",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:pinterest:6121450": {
+  "job_id": "6121450",
+  "company": "Pinterest",
+  "title": "Machine Learning Engineer, Core Engineering",
+  "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; Remote, US",
+  "work_mode": "Remote",
+  "experience": "2+ years",
+  "salary": "USD 138,905 - 285,982",
+  "posted": "2024-07-24T10:56:17-04:00",
+  "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It\u2019s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI. Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here . With more than 500 million users around the world and 300 billion ideas saved, Pinterest Machine Learning engineers build personalized experiences to help Pinners create a life they love. With just over 3,000 global employees, our teams are small, mighty, and still growing. At Pinterest, you\u2019ll experience hands-on access to an incredible vault of data and contribute large-scale recommendation systems in ways you won\u2019t find anywhere else. What you\u2019ll do: Build cutting edge technology using the latest advances in deep learning and machine learning to personalize Pinterest Partner closely with teams across Pinterest to experiment and improve ML models for various product surfaces (Homefeed, Ads, Growth, Shopping, and Search), while gaining knowledge of how ML works in different areas Use data driven methods and leverage the unique properties of our data to improve candidates retrieval Work in a high-impact environment with quick experimentation and product launches Keeping up with industry trends in recommendation systems What we\u2019re looking for: 2+ years of industry experience applying machine learning methods (e.g., user modeling, personalization, recommender systems, search, ranking, natural language processing, reinforcement learning, and graph representation learning) End-to-end hands-on experience with building data processing pipelines, large scale machine learning systems, and big data technologies (e.g., Hadoop/Spark) Bachelor\u2019s degree in computer science, machine learning, statistics, a related field or equivalent experience Nice to have: M.S. or PhD in Machine Learning or related areas Publications at top ML conferences Experience using Cursor, Copilot, Codex, or similar AI coding assistants for development, debugging, testing, and refactoring Familiarity with LLM-powered productivity tools for documentation search, experiment analysis, SQL/data exploration, and engineering workflow acceleration Expertise in scalable realtime systems that process stream data Passion for applied ML and the Pinterest product Relocation Statement: This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model. #LI-SA1 #LI-REMOTE At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise. Information regarding the culture at Pinterest and benefits available for this position can be found here . US based applicants only $138,905 \u2014 $285,982 USD Our Commitment to Inclusion: Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support. By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.",
+  "required_skills": [
+   "Machine Learning",
+   "Spark"
+  ],
+  "matching_skills": [
+   "LLM",
+   "SQL"
+  ],
+  "missing_required": [
+   "Machine Learning",
+   "Spark"
+  ],
+  "missing_preferred": [
+   "Machine Learning"
+  ],
+  "score": 37,
+  "band": "Low",
+  "why": "experience ask (2+ years) fits; remote-friendly; mentions visa/relocation support",
+  "deadline": "Not Disclosed",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121450",
+  "source": "Greenhouse (company board)",
+  "dedupe": "1658cecb4600e02c",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:pinterest:6121543": {
+  "job_id": "6121543",
+  "company": "Pinterest",
+  "title": "Machine Learning Engineer, EPD Ads",
+  "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
+  "work_mode": "Not Disclosed",
+  "experience": "2+ years",
+  "salary": "USD 163,418 - 285,982",
+  "posted": "2024-07-23T19:10:09-04:00",
+  "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It\u2019s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI. Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here . With more than 600 million users around the world and 300 billion ideas saved, Pinterest Machine Learning engineers build personalized experiences to help Pinners create a life they love. With just over 4,000 global employees, our teams are small, mighty, and still growing. At Pinterest, you\u2019ll experience hands-on access to an incredible vault of data and contribute large-scale recommendation systems in ways you won\u2019t find anywhere else. Within the EPD (Engineering, Product, and Design), Ads ML Engineering team connects the dots between the aspirations of Pinners and the products offered by our partners. In this role, you will be responsible for developing and executing a vision for the evolution of the machine learning technology stack within Ads. What you\u2019ll do: Build cutting edge technology using the latest advances in deep learning and machine learning to personalize Pinterest Partner closely with teams across Pinterest to experiment and improve ML models for various product surfaces (Homefeed, Ads, Growth, Shopping, and Search), while gaining knowledge of how ML works in different areas Use data driven methods and leverage the unique properties of our data to improve candidates retrieval Work in a high-impact environment with quick experimentation and product launches Keep up with industry trends in recommendation systems Leverage LLMs to enhance content understanding What we\u2019re looking for: 2+ years of industry experience applying machine learning methods (e.g., user modeling, personalization, recommender systems, search, ranking, natural language processing, reinforcement learning, and graph representation learning) Bachelor\u2019s degree in computer science, machine learning, statistics, a related field or equivalent experience End-to-end hands-on experience with building data processing pipelines, large scale machine learning systems, and big data technologies (e.g., Hadoop/Spark) Practical knowledge of large scale recommender systems, or modern ads ranking, retrieval, targeting, marketplace systems Nice to have: Publications at top ML conferences Experience using Cursor, Copilot, Codex, or similar AI coding assistants for development, debugging, testing, and refactoring Familiarity with LLM-powered productivity tools for documentation search, experiment analysis, SQL/data exploration, and engineering workflow acceleration Expertise in scalable realtime systems that process stream data Passion for applied ML and the Pinterest product Background in computational advertising Relocation Statement: This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model. #LI-HYBRID #LI-SM4 At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise. Information regarding the culture at Pinterest and benefits available for this position can be found here . US based applicants only $163,418 \u2014 $285,982 USD Our Commitment to Inclusion: Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support. By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.",
+  "required_skills": [
+   "LLM",
+   "Machine Learning",
+   "Spark"
+  ],
+  "matching_skills": [
+   "LLM",
+   "SQL"
+  ],
+  "missing_required": [
+   "Machine Learning",
+   "Spark"
+  ],
+  "missing_preferred": [],
+  "score": 50,
+  "band": "Low",
+  "why": "matches required skills: LLM; experience ask (2+ years) fits; mentions visa/relocation support",
+  "deadline": "Not Disclosed",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121543",
+  "source": "Greenhouse (company board)",
+  "dedupe": "263325336bdbe451",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:pinterest:7473497": {
+  "job_id": "7473497",
+  "company": "Pinterest",
+  "title": "Machine Learning Engineer II, Core Engineering ",
+  "location": "Toronto, ON, CA",
+  "work_mode": "On-site",
+  "experience": "2+ years",
+  "salary": "CAD 170,840 - 220,840",
+  "posted": "2025-12-22T19:05:53-05:00",
+  "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It\u2019s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI. Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here . With more than 500 million users around the world and 300 billion ideas saved, Pinterest Machine Learning engineers build personalized experiences to help Pinners create a life they love. With just over 4,000 global employees, our teams are small, mighty, and still growing. At Pinterest, you\u2019ll experience hands-on access to an incredible vault of data and contribute large-scale recommendation systems in ways you won\u2019t find anywhere else. What you\u2019ll do: Build cutting edge technology using the latest advances in deep learning and machine learning to personalize Pinterest Partner closely with teams across Pinterest to experiment and improve ML models for various product surfaces (Homefeed, Ads, Growth, Shopping, and Search), while gaining knowledge of how ML works in different areas Use data driven methods and leverage the unique properties of our data to improve candidates retrieval Work in a high-impact environment with quick experimentation and product launches Keeping up with industry trends in recommendation systems What we\u2019re looking for: 2+ years of industry experience applying machine learning methods (e.g., user modeling, personalization, recommender systems, search, ranking, natural language processing, reinforcement learning, and graph representation learning) End-to-end hands-on experience with building data processing pipelines, large scale machine learning systems, and big data technologies (e.g., Hadoop/Spark) M.S. or PhD in Machine Learning or related areas Expertise in scalable realtime systems that process stream data Passion for applied ML and the Pinterest product Nice To Have: Experience using Cursor, Copilot, Codex, or similar AI coding assistants for development, debugging, testing, and refactoring. Familiarity with LLM-powered productivity tools for documentation search, experiment analysis, SQL/data exploration, and engineering workflow acceleration. This job posting is for an open vacancy. Please note that the company utilizes artificial intelligence to screen applicants for the positions. Relocation Statement: This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model. In-Office Requirement Statement: We let the type of work you do guide the collaboration style. That means we're not always working in an office, but we continue to gather for key moments of collaboration and connection. #LI-REMOTE At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise. Information regarding the culture at Pinterest and benefits available for this position can be found here . Canada based applicants only $170,840 \u2014 $220,840 CAD Our Commitment to Inclusion: Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support. By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.",
+  "required_skills": [
+   "Machine Learning",
+   "Spark"
+  ],
+  "matching_skills": [
+   "LLM",
+   "SQL"
+  ],
+  "missing_required": [
+   "Machine Learning",
+   "Spark"
+  ],
+  "missing_preferred": [],
+  "score": 37,
+  "band": "Low",
+  "why": "experience ask (2+ years) fits; mentions visa/relocation support",
+  "deadline": "Not Disclosed",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7473497",
+  "source": "Greenhouse (company board)",
+  "dedupe": "90e7083ed92cab47",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:pinterest:7697137": {
+  "job_id": "7697137",
+  "company": "Pinterest",
+  "title": "Machine Learning Engineer II, Responsible AI",
+  "location": "San Francisco, CA, US; Remote, US",
+  "work_mode": "Remote",
+  "experience": "2+ years",
+  "salary": "USD 138,905 - 285,982",
+  "posted": "2026-03-10T19:56:48-04:00",
+  "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It\u2019s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI. Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here . The Responsible AI team is part of the Advanced Technologies Group (ATG), Pinterest\u2019s advanced machine learning team. ATG\u2019s goal is to keep Pinterest at the forefront of machine learning technology across multiple use cases including recommendations, ranking, content understanding, and more. It is an applied team that works horizontally across the company on state of the art AI and ML and works on directly bringing that technology to the product in collaboration with product engineering teams. The team also publishes its work in applied research conferences, but the main goal of the team is to have a direct impact on business metrics. At Pinterest our goal is to inspire pinners (our users) to live the life they love. The product is powered by state of the art ML algorithms which are used to understand both the billions of visually rich items on the platform and the interests of our 535M+ monthly active users and recommend inspiring personalized content to them. What this means is that ML at Pinterest is not only multi-modal utilizing image, text, and graph signals as input, but it needs to operate at a very large scale and often in a real time interactive user experience. Pinterest is known for being a positive and inspirational place on the internet and we believe that inspiration begins with representation and belonging. The Responsible AI team is a horizontal team that collaborates across the company on various initiatives. These range from Generative AI alignment, evaluation, and mitigations - ensuring these models are safe, bias-free, and aligned with Pinterest\u2019s vision and policies - to championing ML Fairness and developing user-facing features that enhance our product for all users. This includes launching groundbreaking features such as user-controllable skin tone , hair pattern search refinements, and more recently, body type . You\u2019ll help shape forward-thinking projects, develop advanced ML approaches rooted in fairness and equitability, and pioneer responsible AI safeguards for emerging technologies. By joining this team, you\u2019ll make a lasting impact on our Pinners, our business, and the evolution of ethical AI at Pinterest. What you'll do: execute on projects in the responsible AI frontier, to identify, avoid, and mitigate bias across a wide range of ML applications at Pinterest including generative AI. Collaborate with other engineering teams (trust and safety, user modeling, content understanding,) to leverage their platforms and signals and work with them to collaborate on the adoption and evaluation of Responsible AI practices and ML Fairness tooling across Pinterest. Mentor junior engineers on the Responsible AI team and across the company on the R-AI space. Work with the team and senior leaders at the company to define and drive technical strategy in this area. What we're looking for: Extensive, real-world experience applying advanced ML methods to production systems, with a strong track record in responsible technology - spanning fairness, ethics, and broader societal considerations. Deep familiarity with cutting-edge ML architectures (e.g., transformer-based models, 2-tower architectures, LLMs) and their applications in large-scale Search and Recommender Systems. Proven ability to measure, deploy, and refine fairness interventions and broader Responsible AI solutions at scale, bridging state-of-the-art research with tangible product impact. 2+ years working experience in the engineering teams that build large-scale ML-driven user-facing products Masters or PhD in Comp Sci or related fields Nice to have: Publications at top ML conferences Experience using Cursor, Copilot, Codex, or similar AI coding assistants for development, debugging, testing, and refactoring Familiarity with LLM-powered productivity tools for documentation search, experiment analysis, SQL/data exploration, and engineering workflow acceleration Expertise in scalable realtime systems that process stream data Passion for applied research and the Pinterest product Relocation Statement: This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model. In-Office Requirement Statement: We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role. This role will need to be in the office for in-person collaboration 1-2 times/quarter, and therefore can be situated anywhere in the country. #LI-HYBRID At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, r",
+  "required_skills": [
+   "DSA",
+   "LLM",
+   "Machine Learning"
+  ],
+  "matching_skills": [
+   "DSA",
+   "LLM",
+   "SQL"
+  ],
+  "missing_required": [
+   "Machine Learning"
+  ],
+  "missing_preferred": [],
+  "score": 72,
+  "band": "Strong",
+  "why": "matches required skills: DSA, LLM; experience ask (2+ years) fits; remote-friendly; mentions visa/relocation support",
+  "deadline": "Not Disclosed",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7697137",
+  "source": "Greenhouse (company board)",
+  "dedupe": "e6c9d2127323877e",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:pinterest:5132899": {
+  "job_id": "5132899",
+  "company": "Pinterest",
+  "title": "Software Engineer II, Backend",
+  "location": "Toronto, ON, CA",
+  "work_mode": "On-site",
+  "experience": "2+ years",
+  "salary": "CAD 139,378 - 189,378",
+  "posted": "2024-08-22T15:10:20-04:00",
+  "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It\u2019s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI. Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here . We are looking for inquisitive, well-rounded Backend engineers to join our Core, Monetization, and Tech Foundations engineering teams. Working closely with product managers, designers, data scientists, and backend engineers, you\u2019ll play an important role in enabling the newest technologies and experiences as we scale and evolve. You will build robust frameworks & features. You will accelerate velocity for one of the world\u2019s largest public cloud workloads. You will empower both developers and Pinners alike. You\u2019ll have the opportunity to find creative solutions to thought-provoking problems. Even better, because we covet the kind of courageous thinking that\u2019s required in order for big bets and smart risks to pay off, you\u2019ll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release. What you\u2019ll do: Build out the backend for Pinner-facing features to power the future of inspiration on Pinterest Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale to support millions of users Partner with design, product, and backend teams to build end-to-end functionality Put on your Pinner hat to suggest new product ideas and features Employ automated testing to build features with a high degree of technical quality, taking responsibility for the components and features you develop Grow as an engineer by working with world-class peers on varied and high impact projects Design, develop, and operate large scale, distributed systems and networks Work with Engineering customers to understand new requirements and address them in a scalable and efficient manner Actively work to improve the developer process and experience in all phases from coding to operation Leverage AI to seek faster execution (i.e. draft, prototype, outline) and explore alternative options (i.e. iterate, compare approaches) Leverage AI to synthesize information (summarize, distill themes) and automate repeatable tasks (documentation, reporting, QA checks) What we\u2019re looking for: 2+ years of industry backend development experience, building consumer or business facing products Proficiency in common backend tech stacks for RESTful API, online service, storage, caching and data processing Experience building & operating large scale distributed systems and/or networks. Bonus points if you enjoy deploying and operating large scale workloads on a public cloud footprint Experience in Python, Java, C++, or Go or another language and a willingness to learn Experience in following best practices in writing reliable and maintainable code that may be used by many other engineers Ability to keep up-to-date with new technologies to understand what should be incorporated Strong collaboration and communication skills Demonstrated ability to use AI to improve speed and quality in your day-to-day workflow for relevant outputs. Strong track record of critical evaluation and verification of AI-assisted work (e.g., testing, source-checking, data validation, peer review). High integrity and ownership: you protect sensitive data, avoid over-reliance on AI, and remain accountable for final decisions and deliverables. Bachelor\u2019s or Master\u2019s degree in a relevant field such as Computer Science, or equivalent experience Relocation Statement: This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model. In-Office Requirement Statement We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role. This role will need to be in the office for in-person collaboration 1-2 times every 6-months and therefore can be situated anywhere in Ontario. #LI-HYBRID #LI-DG2 At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise. Information regarding the culture at Pinterest and benefits available for this position can be found here . Canada based applicants only $139,378 \u2014 $189,378 CAD Our Commitment to Inclusion: Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions),",
+  "required_skills": [],
+  "matching_skills": [
+   "C++",
+   "Java",
+   "Python"
+  ],
+  "missing_required": [],
+  "missing_preferred": [
+   "Go"
+  ],
+  "score": 62,
+  "band": "Potential",
+  "why": "experience ask (2+ years) fits; mentions visa/relocation support",
+  "deadline": "Not Disclosed",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=5132899",
+  "source": "Greenhouse (company board)",
+  "dedupe": "a6fe5b2633e48a45",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:pinterest:8227344": {
+  "job_id": "8227344",
+  "company": "Pinterest",
+  "title": "Software Engineer II, EPD Ads",
+  "location": "San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US",
+  "work_mode": "Remote",
+  "experience": "2+ years",
+  "salary": "USD 123,696 - 254,667",
+  "posted": "2026-10-05T16:42:04-04:00",
+  "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It\u2019s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI. Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here . Within the EPD (Engineering, Product, and Design), Ads Engineering teams connects the dots between the aspirations of Pinners and the products offered by our partners. In this role, you will be responsible for developing and executing a vision for the evolution of the machine learning technology stack within Ads. We are looking for inquisitive, well-rounded Full-stack and backend engineers to join our Monetization Engineering teams. Working closely with product managers, designers, and backend engineers, you\u2019ll play an important role in enabling the newest technologies and experiences. You will build robust frameworks & features. You will empower both developers and Pinners alike. You\u2019ll have the opportunity to find creative solutions to thought-provoking problems. Even better, because we covet the kind of courageous thinking that\u2019s required in order for big bets and smart risks to pay off, you\u2019ll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release. What you\u2019ll do: Build out full-stack Pinner-facing features to power the future of inspiration on Pinterest Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale to support millions of users Partner with design, product, and backend teams to build end-to-end functionality Put on your Pinner hat to suggest new product ideas and features Employ automated testing to build features with a high degree of technical quality, taking responsibility for the components and features you develop Grow as an engineer by working with world-class peers on varied and high impact projects What we\u2019re looking for: Minimum 2 years of industry full-stack or backend development experience, building consumer or business facing products Bachelor\u2019s or Master\u2019s degree in a relevant field such as Computer Science, or equivalent experience Proficiency in one or more common backend and frontend tech stacks: e.g. Javascript, React, API, storage, caching and data processing Experience in following best practices in writing reliable and maintainable code that may be used by many other engineers Ability to keep up-to-date with new technologies to understand what should be incorporated Strong collaboration and communication skills Relocation Statement: This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model. In-Office Requirement Statement: We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role. This role will need to be in the office for in-person collaboration 1-2 times per month and therefore can be situated anywhere in the Bay Area, Seattle, or New York City. #LI-HYBRID #LI-AK7 At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise. Information regarding the culture at Pinterest and benefits available for this position can be found here . US based applicants only $123,696 \u2014 $254,667 USD Our Commitment to Inclusion: Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support. By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.",
+  "required_skills": [
+   "JavaScript",
+   "Machine Learning",
+   "React"
+  ],
+  "matching_skills": [
+   "JavaScript",
+   "React"
+  ],
+  "missing_required": [
+   "Machine Learning"
+  ],
+  "missing_preferred": [],
+  "score": 68,
+  "band": "Potential",
+  "why": "matches required skills: JavaScript, React; experience ask (2+ years) fits; remote-friendly; mentions visa/relocation support",
+  "deadline": "Not Disclosed",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8227344",
+  "source": "Greenhouse (company board)",
+  "dedupe": "eff9f1b33b41dcb7",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
+ },
+ "greenhouse:zscaler:5123489007": {
+  "job_id": "5123489007",
+  "company": "Zscaler",
+  "title": "Escalation Engineer - ZIA/ZPA",
+  "location": "Bangalore, IND; Mohali, IND",
+  "work_mode": "Hybrid",
+  "experience": "Not Disclosed",
+  "salary": "Not Disclosed",
+  "posted": "2026-05-01T13:20:27-04:00",
+  "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. Role We are looking for a Escalation Engineer to join our team in a hybrid capacity based in Bangalore/Mohali, reporting to the Senior Manager, Product Support within our Support department. The ideal candidate will function as the highest level of technical support within the TAC, responsible for resolving the most complex and critical issues escalated from Level I and Level II support engineers. What you\u2019ll do (Role Expectations) Own and drive resolution of escalated customer issues and critical situations, ensuring timely, high-quality outcomes Work on critical customer cases and resolve them within established/expected resolution timelines (SLAs/OLAs), providing clear status and action plans throughout Participate in a 24x7 support operation, including an on-call rotation (as required) and Collaborate with Engineering to support customer testing efforts and accelerate troubleshooting and resolution Reproduce customer-reported issues in controlled environments to validate defects and provide clear, actionable findings to Engineering and Operations Create and maintain technical knowledge base/support database entries to document troubleshooting steps and resolutions when content does not already exist Who You Are (Success Profile) You act like an owner. Your passion for the mission fuels your bias for action. You operate with integrity because you genuinely care about the outcome. You adapt to what\u2019s needed, navigating seamlessly between high-level strategy and hands-on execution. You are a problem-solver. You seek out challenges because you are energized by finding solutions, knowing that solving the hard problems delivers the biggest impact. You are a high-trust collaborator. You embrace our challenge culture by giving and receiving ongoing feedback\u2014knowing that candor delivered with clarity and respect is the truest form of teamwork. You are customer-obsessed. You build deep empathy for the customer and anchor your decisions in solving their real-world problems. You champion their needs from start to finish, knowing their success is our success. You operate with urgency. You understand that in a high-growth environment, speed and quality are not mutually exclusive. You have a relentless focus on execution and a bias for action to win for the customer and the team. What We\u2019re Looking for (Minimum Qualifications) Demonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving Bachelors with 8 plus years of experience as a Support Engineer or Senior Support Engineer supporting networking or web security products Proven experience in handling critical escalations and driving them to successful resolution A strong professional drive to thrive in a high-pressure environment of daily escalations and a genuine passion for resolving complex technical challenges for customers Proficiency in troubleshooting network issues using standard diagnostic tools (e.g., Ping, Traceroute, MTR, etc.) What Will Make You Stand Out (Preferred Qualifications) Demonstrate a proven ability to leverage AI technologies and workflows to drive measurable operational efficiency Strong understanding of network security concepts and technologies (SSL/TLS, VPNs, Firewall, IDS/IPS) In-depth knowledge of VPN technologies, including IPsec and various VPN clients #LIHybrid #LIRR1 At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure. Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including: Various health plans Time off plans for vacation and sick time Parental leave options Retirement options Education reimbursement In-office perks, and more! Learn more about Zscaler's hybrid working model and benefits here . By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines. Zscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. See more information by cli",
+  "required_skills": [],
+  "matching_skills": [],
+  "missing_required": [],
+  "missing_preferred": [],
+  "score": 49,
+  "band": "Low",
+  "why": "in preferred city (Bangalore)",
+  "deadline": "Not Disclosed",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007",
+  "source": "Greenhouse (company board)",
+  "dedupe": "e6a104d1c31d5805",
+  "first_seen": "2026-12-19T12:22:33.250776+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
  }
 }
