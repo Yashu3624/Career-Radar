@@ -1,5 +1,27 @@
 {
- "greenhouse": ["razorpaysoftwareprivatelimited","rubrik","databricks","stripe","cloudflare","airbnb","coinbase","mongodb","elastic","postman","phonepe","groww","dream11","browserstack","freshworks"],
- "lever": ["meesho","cred","swiggy","paytm","upgrad"],
- "ashby": ["notion","ramp","openai","linear","supabase"]
+ "greenhouse": [
+  "razorpaysoftwareprivatelimited",
+  "rubrik",
+  "databricks",
+  "stripe",
+  "cloudflare",
+  "airbnb",
+  "coinbase",
+  "mongodb",
+  "elastic",
+  "groww"
+ ],
+ "lever": [
+  "meesho",
+  "cred",
+  "paytm",
+  "upgrad"
+ ],
+ "ashby": [
+  "notion",
+  "ramp",
+  "openai",
+  "linear",
+  "supabase"
+ ]
 }

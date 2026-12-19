@@ -19,7 +19,7 @@ OTHER_SKILLS = ["go","golang","rust","kotlin","swift","c#",".net","ruby","rails"
  "terraform","azure","gcp","mongodb","redis","elasticsearch","spark","airflow","django","flask","fastapi","angular","vue","next.js",
  "snowflake","pytorch","tensorflow","langchain","machine learning","android","ios"]
 ROLE_OK = re.compile(r"software|sde|backend|back-end|full.?stack|java|node|ai |ml |llm|generative|agent|platform|developer|engineer", re.I)
-ROLE_BAD = re.compile(r"senior manager|director|vp |vice president|head of|principal|staff|manager|intern\b|internship|unpaid|sales|recruiter|designer|analyst|qa |sdet|embedded|hardware|security engineer|devops|sre", re.I)
+ROLE_BAD = re.compile(r"senior|sr\.? |lead\b|architect|distinguished|fellow|\b(iii|iv)\b|director|vp |vice president|head of|principal|staff|manager|intern\b|internship|unpaid|sales|recruiter|designer|analyst|qa |sdet|embedded|hardware|security engineer|devops|sre", re.I)
 CITIES = ["hyderabad","bangalore","bengaluru","pune","chennai","gurgaon","gurugram","noida","mumbai"]
 UA = {"User-Agent": "CareerRadar/1.0 (personal job tracker)"}
 
@@ -29,26 +29,38 @@ def get(url):
 
 def strip(html):
     import html as h
-    return re.sub(r"\s+"," ", h.unescape(re.sub(r"<[^>]+>"," ", html or ""))).strip()
+    t = re.sub(r"<[^>]+>", " ", h.unescape(html or ""))
+    return re.sub(r"\s+", " ", h.unescape(t)).strip()
+
+def clean_name(n): return re.sub(r"\s*(Job Board|Careers|Jobs)$", "", n.strip(), flags=re.I)
+def pretty(slug): return slug.replace("-", " ").title()
+DISP = {"gcp":"GCP","aws":"AWS","c#":"C#",".net":".NET","next.js":"Next.js","golang":"Go","go":"Go","ios":"iOS","fastapi":"FastAPI",
+ "mongodb":"MongoDB","php":"PHP","pytorch":"PyTorch","tensorflow":"TensorFlow","langchain":"LangChain"}
+def disp(k): return DISP.get(k, k.title())
 
 def iso_ms(ms): return datetime.fromtimestamp(ms/1000, timezone.utc).isoformat() if ms else NA
 
 # ---- sources -> normalized dicts ----
+def gh_salary(j):
+    for r in j.get("pay_input_ranges") or []:
+        if r.get("min_cents") is not None and r.get("max_cents") is not None:
+            return f"{r.get('currency_type','')} {r['min_cents']//100:,} - {r['max_cents']//100:,}".strip()
+    return NA
 def greenhouse(slug):
-    for j in get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true")["jobs"]:
-        yield dict(id=str(j["id"]), company=j.get("company_name") or slug, title=j["title"],
+    for j in get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true&pay_transparency=true")["jobs"]:
+        yield dict(id=str(j["id"]), company=clean_name(j.get("company_name") or pretty(slug)), title=j["title"],
           location=(j.get("location") or {}).get("name") or NA, url=j["absolute_url"],
-          desc=strip(j.get("content")), posted=j.get("first_published") or NA, salary=NA, deadline=NA, workmode=None)
+          desc=strip(j.get("content")), posted=j.get("first_published") or NA, salary=gh_salary(j), deadline=NA, workmode=None)
 def lever(slug):
     for j in get(f"https://api.lever.co/v0/postings/{slug}?mode=json"):
         c = j.get("categories") or {}
-        yield dict(id=j["id"], company=slug, title=j["text"], location=c.get("location") or NA, url=j["hostedUrl"],
+        yield dict(id=j["id"], company=pretty(slug), title=j["text"], location=c.get("location") or NA, url=j["hostedUrl"],
           desc=j.get("descriptionPlain") or "", posted=iso_ms(j.get("createdAt")), salary=NA, deadline=NA,
           workmode=(j.get("workplaceType") or "").lower() or None)
 def ashby(slug):
     for j in get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true")["jobs"]:
         comp = (j.get("compensation") or {}).get("compensationTierSummary") or NA
-        yield dict(id=j["id"], company=slug, title=j["title"], location=j.get("location") or NA, url=j["jobUrl"],
+        yield dict(id=j["id"], company=pretty(slug), title=j["title"], location=j.get("location") or NA, url=j["jobUrl"],
           desc=j.get("descriptionPlain") or strip(j.get("descriptionHtml")), posted=j.get("publishedAt") or NA,
           salary=comp, deadline=NA, workmode=("remote" if j.get("isRemote") else None))
 SOURCES = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby}
@@ -61,16 +73,18 @@ def find_skills(text, vocab):
     return out
 
 def parse_exp(text):
-    m = re.search(r"(\d+)\s*(?:\+|-|–|to)?\s*(\d+)?\s*\+?\s*years?", text, re.I)
-    if not m: return None
-    lo = int(m.group(1)); hi = int(m.group(2)) if m.group(2) else None
-    return lo, hi
+    best = None
+    for m in re.finditer(r"(\d+)\s*(?:\+|-|–|to)?\s*(\d+)?\s*\+?\s*years?(?!\s*(?:ago|old))", text, re.I):
+        lo = int(m.group(1)); hi = int(m.group(2)) if m.group(2) else None
+        if lo > 15: continue
+        if best is None or lo > best[0]: best = (lo, hi)
+    return best
 
 def classify(j):
     loc, d = j["location"].lower(), j["desc"].lower()
     remote = (j["workmode"] == "remote") or "remote" in loc
-    mode = "Remote" if remote else ("Hybrid" if "hybrid" in loc or "hybrid" in d[:3000] else
-           "On-site" if j["location"] != NA else NA)
+    mode = "Remote" if remote else ("Hybrid" if re.search(r"\bhybrid\b", loc+" "+d[:3000]) else
+           "On-site" if re.search(r"on-?site|in-office|work from office", d) else NA)
     india = "india" in loc or any(c in loc for c in CITIES) or (remote and "india" in loc)
     intl_ok = bool(re.search(r"visa sponsorship|relocation (assistance|support|package)|we sponsor", d))
     pref_city = next((c for c in CITIES if c in loc), None)
@@ -86,7 +100,7 @@ def analyze(j):
     req_text, pref_text = split[0], (split[1] if len(split) > 1 else "")
     req = find_skills(req_text, list(MY_SKILLS)+OTHER_SKILLS); pref = find_skills(pref_text, list(MY_SKILLS)+OTHER_SKILLS)
     mine_req = {MY_SKILLS[k] for k in req if k in MY_SKILLS}; mine_pref = {MY_SKILLS[k] for k in pref if k in MY_SKILLS}
-    miss_req = sorted({k for k in req if k not in MY_SKILLS}); miss_pref = sorted({k for k in pref if k not in MY_SKILLS})
+    miss_req = sorted({disp(k) for k in req if k not in MY_SKILLS}); miss_pref = sorted({disp(k) for k in pref if k not in MY_SKILLS})
     n_req = len({MY_SKILLS.get(k,k) for k in req})
     skill = 40*(len(mine_req)/n_req) if n_req else 15  # unknown requirements: neutral-low
     skill += min(10, 2*len(mine_pref))
@@ -105,7 +119,7 @@ def analyze(j):
     if pref_city: why.append(f"in preferred city ({pref_city.title()})")
     if remote: why.append("remote-friendly")
     if intl_ok and not india: why.append("mentions visa/relocation support")
-    return dict(mode=mode, experience=exp_txt, req_skills=sorted(MY_SKILLS.get(k,k) for k in req),
+    return dict(mode=mode, experience=exp_txt, req_skills=sorted({MY_SKILLS.get(k) or disp(k) for k in req}),
         matching=sorted(mine_req|mine_pref), missing_required=miss_req, missing_preferred=miss_pref,
         score=score, why="; ".join(why) or "Role title fits; few explicit skill signals in the description")
 
@@ -119,16 +133,15 @@ def run(sources=SOURCES, companies=None):
     companies = companies or json.loads((ROOT/"companies.json").read_text())
     db = json.loads(JOBS.read_text()) if JOBS.exists() else {}
     by_url = {canon(v["url"]): k for k, v in db.items()}
-    errors, seen, new = [], set(), 0
+    errors, seen, seen_raw, new = [], set(), set(), 0
     for src, slugs in companies.items():
         for slug in slugs:
             try: raw = list(sources[src](slug))
             except Exception as e: errors.append({"source": src, "company": slug, "error": str(e)[:120]}); continue
             for j in raw:
+                rid = by_url.get(canon(j["url"])) or next((k for k, v in db.items() if v.get("dedupe")==key(j)), f"{src}:{slug}:{j['id']}")
                 a = analyze(j)
-                if not a: continue
-                rid = f"{src}:{slug}:{j['id']}"
-                rid = by_url.get(canon(j["url"])) or next((k for k, v in db.items() if v.get("dedupe")==key(j)), rid)
+                if not a: seen_raw.add(rid); continue
                 seen.add(rid)
                 rec = dict(job_id=j["id"], company=j["company"], title=j["title"], location=j["location"], work_mode=a["mode"],
                     experience=a["experience"], salary=j["salary"], posted=j["posted"], description=j["desc"][:6000],
@@ -137,14 +150,16 @@ def run(sources=SOURCES, companies=None):
                     deadline=j["deadline"], url=j["url"], source=src.title()+" (company board)", dedupe=key(j))
                 if rid in db: rec["first_seen"] = db[rid]["first_seen"]
                 else: rec["first_seen"] = now; new += 1
-                db[rid] = {**db.get(rid, {}), **rec, "closed": False, "closed_at": None}
+                db[rid] = {**db.get(rid, {}), **rec, "closed": False, "closed_at": None, "hidden": False}
     ok_sources = {(e["source"], e["company"]) for e in errors}
+    for rid in seen_raw:
+        if rid in db: db[rid]["hidden"] = True
     for rid, v in db.items():  # mark closed only if its board was fetched successfully this run
         s, c = rid.split(":")[0], rid.split(":")[1]
-        if rid not in seen and (s, c) not in ok_sources and not v.get("closed"):
+        if rid not in seen and rid not in seen_raw and (s, c) not in ok_sources and not v.get("closed"):
             v["closed"], v["closed_at"] = True, now
     JOBS.parent.mkdir(exist_ok=True); JOBS.write_text(json.dumps(db, indent=1))
-    st = dict(last_success=now, source_errors=errors, new_jobs=new, total=len(db), open=sum(not v["closed"] for v in db.values()),
+    st = dict(last_success=now, source_errors=errors, new_jobs=new, total=sum(not v.get("hidden") for v in db.values()), open=sum(not v["closed"] and not v.get("hidden") for v in db.values()),
               next_run_note="Scheduled every 30 minutes by GitHub Actions (best-effort timing)")
     STATUS.write_text(json.dumps(st, indent=1)); return st
 
