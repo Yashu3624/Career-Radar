@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Career Radar fetcher: public Greenhouse/Lever/Ashby APIs -> data/jobs.json. Stdlib only."""
-import json, re, sys, hashlib, urllib.request, urllib.parse
+import os, json, re, sys, hashlib, urllib.request, urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -74,7 +74,50 @@ def ashby(slug):
         yield dict(id=j["id"], company=pretty(slug), title=j["title"], location=j.get("location") or NA, url=j["jobUrl"],
           desc=j.get("descriptionPlain") or strip(j.get("descriptionHtml")), posted=j.get("publishedAt") or NA,
           salary=comp, deadline=NA, workmode=("remote" if j.get("isRemote") else None))
-SOURCES = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby}
+def workable(slug):
+    d = get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true")
+    for j in d.get("jobs", []):
+        loc = ", ".join(x for x in [j.get("city"), j.get("state"), j.get("country")] if x) or NA
+        yield dict(id=str(j.get("shortcode") or j.get("id")), company=d.get("name") or pretty(slug), title=j["title"], location=loc,
+          url=j.get("url") or j.get("application_url"), desc=strip(j.get("description")), posted=j.get("published_on") or j.get("created_at") or NA,
+          salary=NA, deadline=NA, workmode="remote" if j.get("telecommuting") else None)
+def recruitee(slug):
+    for j in get(f"https://{slug}.recruitee.com/api/offers/").get("offers", []):
+        yield dict(id=str(j["id"]), company=j.get("company_name") or pretty(slug), title=j["title"], location=j.get("location") or NA,
+          url=j.get("careers_url"), desc=strip((j.get("description") or "")+" "+(j.get("requirements") or "")),
+          posted=j.get("published_at") or j.get("created_at") or NA, salary=NA, deadline=NA, workmode="remote" if j.get("remote") else None)
+def smartrecruiters(slug):
+    base = f"https://api.smartrecruiters.com/v1/companies/{slug}/postings"
+    for j in get(base+"?limit=100").get("content", []):
+        l = j.get("location") or {}
+        if ROLE_BAD.search(j["name"]) or not ROLE_OK.search(j["name"]): continue
+        if not (str(l.get("country","")).lower() == "in" or l.get("remote")): continue
+        try: d = get(f"{base}/{j['id']}")
+        except Exception: d = {}
+        secs = (d.get("jobAd") or {}).get("sections") or {}
+        text = " ".join((secs.get(k) or {}).get("text", "") for k in ("jobDescription", "qualifications", "additionalInformation"))
+        yield dict(id=j["id"], company=(j.get("company") or {}).get("name") or pretty(slug), title=j["name"],
+          location=", ".join(x for x in [l.get("city"), str(l.get("country","")).upper()] if x) or NA,
+          url=d.get("postingUrl") or f"https://jobs.smartrecruiters.com/{slug}/{j['id']}", desc=strip(text),
+          posted=j.get("releasedDate") or NA, salary=NA, deadline=NA, workmode="remote" if l.get("remote") else None)
+def adzuna(q):  # aggregator (covers many portals); needs free API key in env, runs once an hour
+    i, k = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
+    if not (i and k): return
+    if datetime.now(timezone.utc).minute >= 30 and os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch": return
+    what, _, where = q.partition(",")
+    url = "https://api.adzuna.com/v1/api/jobs/in/search/1?"+urllib.parse.urlencode(dict(app_id=i, app_key=k, what=what.strip(),
+          where=where.strip(), results_per_page=50, max_days_old=7, sort_by="date"))
+    for j in get(url).get("results", []):
+        sal = NA
+        if j.get("salary_min") and str(j.get("salary_is_predicted")) != "1":
+            sal = f"INR {int(j['salary_min']):,} - {int(j.get('salary_max') or j['salary_min']):,}"
+        yield dict(id=str(j["id"]), company=(j.get("company") or {}).get("display_name") or NA, title=j["title"],
+          location=(j.get("location") or {}).get("display_name") or NA, url=j["redirect_url"], desc=strip(j.get("description")),
+          posted=j.get("created") or NA, salary=sal, deadline=NA, workmode=None)
+SOURCES = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workable": workable, "recruitee": recruitee,
+           "smartrecruiters": smartrecruiters, "adzuna": adzuna}
+NO_CLOSE = {"adzuna"}  # search results: absence does not mean the job closed
+SRC_LABEL = {"adzuna": "Adzuna (job aggregator)"}
 
 # ---- analysis ----
 def find_skills(text, vocab):
@@ -158,11 +201,12 @@ def run(sources=SOURCES, companies=None):
                 a = analyze(j)
                 if not a: seen_raw.add(rid); continue
                 seen.add(rid)
+                if src in NO_CLOSE and rid in db and not db[rid].get("source","").startswith("Adzuna"): continue  # keep direct company link
                 rec = dict(job_id=j["id"], company=j["company"], title=j["title"], location=j["location"], work_mode=a["mode"],
                     experience=a["experience"], salary=j["salary"], posted=j["posted"], description=j["desc"][:6000],
                     required_skills=a["req_skills"], matching_skills=a["matching"], missing_required=a["missing_required"],
-                    missing_preferred=a["missing_preferred"], score=a["score"], band=band(a["score"]), why=a["why"],
-                    deadline=j["deadline"], url=j["url"], source=src.title()+" (company board)", dedupe=key(j))
+                    missing_preferred=a["missing_preferred"], score=a["score"], band=band(a["score"]), why=a["why"]+(" (aggregator listing: short description, check details on the posting)" if src in NO_CLOSE else ""),
+                    deadline=j["deadline"], url=j["url"], source=SRC_LABEL.get(src, src.title()+" (company board)"), dedupe=key(j))
                 if rid in db: rec["first_seen"] = db[rid]["first_seen"]
                 else: rec["first_seen"] = now; new += 1
                 db[rid] = {**db.get(rid, {}), **rec, "closed": False, "closed_at": None, "hidden": False}
@@ -171,7 +215,7 @@ def run(sources=SOURCES, companies=None):
         if rid in db: db[rid]["hidden"] = True
     for rid, v in db.items():  # mark closed only if its board was fetched successfully this run
         s, c = rid.split(":")[0], rid.split(":")[1]
-        if rid not in seen and rid not in seen_raw and (s, c) not in ok_sources and not v.get("closed"):
+        if s not in NO_CLOSE and rid not in seen and rid not in seen_raw and (s, c) not in ok_sources and not v.get("closed"):
             v["closed"], v["closed_at"] = True, now
     JOBS.parent.mkdir(exist_ok=True); JOBS.write_text(json.dumps(db, indent=1))
     st = dict(last_success=now, source_errors=errors, new_jobs=new, total=sum(not v.get("hidden") for v in db.values()), open=sum(not v["closed"] and not v.get("hidden") for v in db.values()),

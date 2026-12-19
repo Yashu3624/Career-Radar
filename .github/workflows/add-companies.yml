@@ -1,0 +1,22 @@
+name: add-companies
+on:
+  workflow_dispatch:
+    inputs:
+      names:
+        description: "Company names, comma separated"
+        required: true
+permissions: {contents: write}
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python find_boards.py
+        env:
+          NAMES: ${{ inputs.names }}
+      - run: |
+          git config user.name "career-radar"; git config user.email "bot@users.noreply.github.com"
+          git add companies.json
+          git diff --cached --quiet || (git commit -m "add companies" && git pull --rebase && git push)

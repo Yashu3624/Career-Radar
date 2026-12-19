@@ -23,5 +23,18 @@
   "openai",
   "linear",
   "supabase"
+ ],
+ "workable": [],
+ "recruitee": [],
+ "smartrecruiters": [],
+ "adzuna": [
+  "software engineer,Hyderabad",
+  "software engineer,Bangalore",
+  "java developer,Pune",
+  "backend engineer,Chennai",
+  "ai engineer,India",
+  "full stack developer,Gurgaon",
+  "node.js developer,Noida",
+  "software engineer,Mumbai"
  ]
 }
