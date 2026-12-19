@@ -9,7 +9,22 @@
   "coinbase",
   "mongodb",
   "elastic",
-  "groww"
+  "groww",
+  "okta",
+  "twilio",
+  "datadog",
+  "samsara",
+  "gitlab",
+  "figma",
+  "dropbox",
+  "pinterest",
+  "reddit",
+  "robinhood",
+  "instacart",
+  "newrelic",
+  "pagerduty",
+  "zscaler",
+  "toast"
  ],
  "lever": [
   "meesho",
