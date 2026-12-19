@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+"""Career Radar fetcher: public Greenhouse/Lever/Ashby APIs -> data/jobs.json. Stdlib only."""
+import json, re, sys, hashlib, urllib.request, urllib.parse
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+JOBS, STATUS = ROOT/"data/jobs.json", ROOT/"data/status.json"
+NA = "Not Disclosed"
+MY_SKILLS = {  # alias -> canonical
+ "java":"Java","python":"Python","c++":"C++","javascript":"JavaScript","typescript":"TypeScript","sql":"SQL",
+ "spring boot":"Spring Boot","spring":"Spring Boot","node.js":"Node.js","nodejs":"Node.js","node":"Node.js",
+ "rest":"REST APIs","graphql":"GraphQL","microservices":"Microservices","react":"React","redux":"Redux",
+ "ai agents":"AI Agents","agentic":"AI Agents","mcp":"MCP","rag":"RAG","llm":"LLM","llms":"LLM",
+ "prompt engineering":"Prompt Engineering","bedrock":"AWS Bedrock","pgvector":"pgvector","vector":"Vector Search",
+ "aws":"AWS","postgresql":"PostgreSQL","postgres":"PostgreSQL","mysql":"MySQL","git":"Git","linux":"Linux",
+ "ci/cd":"CI/CD","unit testing":"Unit Testing","data structures":"DSA","algorithms":"DSA","oop":"OOP","system design":"System Design"}
+OTHER_SKILLS = ["go","golang","rust","kotlin","swift","c#",".net","ruby","rails","php","scala","kafka","kubernetes","docker",
+ "terraform","azure","gcp","mongodb","redis","elasticsearch","spark","airflow","django","flask","fastapi","angular","vue","next.js",
+ "snowflake","pytorch","tensorflow","langchain","machine learning","android","ios"]
+ROLE_OK = re.compile(r"software|sde|backend|back-end|full.?stack|java|node|ai |ml |llm|generative|agent|platform|developer|engineer", re.I)
+ROLE_BAD = re.compile(r"senior manager|director|vp |vice president|head of|principal|staff|manager|intern\b|internship|unpaid|sales|recruiter|designer|analyst|qa |sdet|embedded|hardware|security engineer|devops|sre", re.I)
+CITIES = ["hyderabad","bangalore","bengaluru","pune","chennai","gurgaon","gurugram","noida","mumbai"]
+UA = {"User-Agent": "CareerRadar/1.0 (personal job tracker)"}
+
+def get(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
+        return json.load(r)
+
+def strip(html):
+    import html as h
+    return re.sub(r"\s+"," ", h.unescape(re.sub(r"<[^>]+>"," ", html or ""))).strip()
+
+def iso_ms(ms): return datetime.fromtimestamp(ms/1000, timezone.utc).isoformat() if ms else NA
+
+# ---- sources -> normalized dicts ----
+def greenhouse(slug):
+    for j in get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true")["jobs"]:
+        yield dict(id=str(j["id"]), company=j.get("company_name") or slug, title=j["title"],
+          location=(j.get("location") or {}).get("name") or NA, url=j["absolute_url"],
+          desc=strip(j.get("content")), posted=j.get("first_published") or NA, salary=NA, deadline=NA, workmode=None)
+def lever(slug):
+    for j in get(f"https://api.lever.co/v0/postings/{slug}?mode=json"):
+        c = j.get("categories") or {}
+        yield dict(id=j["id"], company=slug, title=j["text"], location=c.get("location") or NA, url=j["hostedUrl"],
+          desc=j.get("descriptionPlain") or "", posted=iso_ms(j.get("createdAt")), salary=NA, deadline=NA,
+          workmode=(j.get("workplaceType") or "").lower() or None)
+def ashby(slug):
+    for j in get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true")["jobs"]:
+        comp = (j.get("compensation") or {}).get("compensationTierSummary") or NA
+        yield dict(id=j["id"], company=slug, title=j["title"], location=j.get("location") or NA, url=j["jobUrl"],
+          desc=j.get("descriptionPlain") or strip(j.get("descriptionHtml")), posted=j.get("publishedAt") or NA,
+          salary=comp, deadline=NA, workmode=("remote" if j.get("isRemote") else None))
+SOURCES = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby}
+
+# ---- analysis ----
+def find_skills(text, vocab):
+    t = text.lower(); out = set()
+    for k in vocab:
+        if re.search(r"(?<![a-z0-9+#.])"+re.escape(k)+r"(?![a-z0-9+#])", t): out.add(k)
+    return out
+
+def parse_exp(text):
+    m = re.search(r"(\d+)\s*(?:\+|-|–|to)?\s*(\d+)?\s*\+?\s*years?", text, re.I)
+    if not m: return None
+    lo = int(m.group(1)); hi = int(m.group(2)) if m.group(2) else None
+    return lo, hi
+
+def classify(j):
+    loc, d = j["location"].lower(), j["desc"].lower()
+    remote = (j["workmode"] == "remote") or "remote" in loc
+    mode = "Remote" if remote else ("Hybrid" if "hybrid" in loc or "hybrid" in d[:3000] else
+           "On-site" if j["location"] != NA else NA)
+    india = "india" in loc or any(c in loc for c in CITIES) or (remote and "india" in loc)
+    intl_ok = bool(re.search(r"visa sponsorship|relocation (assistance|support|package)|we sponsor", d))
+    pref_city = next((c for c in CITIES if c in loc), None)
+    return mode, india, intl_ok, pref_city, remote
+
+def analyze(j):
+    title = j["title"]
+    if not ROLE_OK.search(title) or ROLE_BAD.search(title): return None
+    mode, india, intl_ok, pref_city, remote = classify(j)
+    if not (india or intl_ok): return None
+    text = title+" "+j["desc"]
+    split = re.split(r"preferred|nice to have|bonus|good to have|plus:", j["desc"], maxsplit=1, flags=re.I)
+    req_text, pref_text = split[0], (split[1] if len(split) > 1 else "")
+    req = find_skills(req_text, list(MY_SKILLS)+OTHER_SKILLS); pref = find_skills(pref_text, list(MY_SKILLS)+OTHER_SKILLS)
+    mine_req = {MY_SKILLS[k] for k in req if k in MY_SKILLS}; mine_pref = {MY_SKILLS[k] for k in pref if k in MY_SKILLS}
+    miss_req = sorted({k for k in req if k not in MY_SKILLS}); miss_pref = sorted({k for k in pref if k not in MY_SKILLS})
+    n_req = len({MY_SKILLS.get(k,k) for k in req})
+    skill = 40*(len(mine_req)/n_req) if n_req else 15  # unknown requirements: neutral-low
+    skill += min(10, 2*len(mine_pref))
+    exp = parse_exp(j["desc"]); exp_txt = NA; exp_pts = 12
+    if exp:
+        lo, hi = exp; exp_txt = f"{lo}-{hi} years" if hi else f"{lo}+ years"
+        exp_pts = 20 if lo <= 1 else 16 if lo <= 2 else 11 if lo <= 3 else 5 if lo <= 5 else 0
+    elif re.search(r"early career|new grad|associate|sde.?i\b|software engineer i\b|entry", title, re.I): exp_pts = 18
+    role = 20 if re.search(r"sde|software (development )?engineer|backend|full.?stack|java|node|ai|llm|generative|agent", title, re.I) else 12
+    loc_pts = 10 if pref_city or (remote and india) else 7 if india else 5 if intl_ok else 0
+    score = round(min(100, skill+exp_pts+role+loc_pts))
+    if exp and exp[0] > 6: return None
+    why = []
+    if mine_req: why.append("matches required skills: "+", ".join(sorted(mine_req)))
+    if exp and exp[0] <= 3: why.append(f"experience ask ({exp_txt}) fits")
+    if pref_city: why.append(f"in preferred city ({pref_city.title()})")
+    if remote: why.append("remote-friendly")
+    if intl_ok and not india: why.append("mentions visa/relocation support")
+    return dict(mode=mode, experience=exp_txt, req_skills=sorted(MY_SKILLS.get(k,k) for k in req),
+        matching=sorted(mine_req|mine_pref), missing_required=miss_req, missing_preferred=miss_pref,
+        score=score, why="; ".join(why) or "Role title fits; few explicit skill signals in the description")
+
+def band(s): return "Excellent" if s>=85 else "Strong" if s>=70 else "Potential" if s>=55 else "Low"
+def key(j): return hashlib.sha1((j["company"].lower()+"|"+j["title"].lower()+"|"+j["location"].lower()).encode()).hexdigest()[:16]
+def canon(u):
+    p = urllib.parse.urlparse(u); return f"{p.netloc}{p.path}".rstrip("/").lower()
+
+def run(sources=SOURCES, companies=None):
+    now = datetime.now(timezone.utc).isoformat()
+    companies = companies or json.loads((ROOT/"companies.json").read_text())
+    db = json.loads(JOBS.read_text()) if JOBS.exists() else {}
+    by_url = {canon(v["url"]): k for k, v in db.items()}
+    errors, seen, new = [], set(), 0
+    for src, slugs in companies.items():
+        for slug in slugs:
+            try: raw = list(sources[src](slug))
+            except Exception as e: errors.append({"source": src, "company": slug, "error": str(e)[:120]}); continue
+            for j in raw:
+                a = analyze(j)
+                if not a: continue
+                rid = f"{src}:{slug}:{j['id']}"
+                rid = by_url.get(canon(j["url"])) or next((k for k, v in db.items() if v.get("dedupe")==key(j)), rid)
+                seen.add(rid)
+                rec = dict(job_id=j["id"], company=j["company"], title=j["title"], location=j["location"], work_mode=a["mode"],
+                    experience=a["experience"], salary=j["salary"], posted=j["posted"], description=j["desc"][:6000],
+                    required_skills=a["req_skills"], matching_skills=a["matching"], missing_required=a["missing_required"],
+                    missing_preferred=a["missing_preferred"], score=a["score"], band=band(a["score"]), why=a["why"],
+                    deadline=j["deadline"], url=j["url"], source=src.title()+" (company board)", dedupe=key(j))
+                if rid in db: rec["first_seen"] = db[rid]["first_seen"]
+                else: rec["first_seen"] = now; new += 1
+                db[rid] = {**db.get(rid, {}), **rec, "closed": False, "closed_at": None}
+    ok_sources = {(e["source"], e["company"]) for e in errors}
+    for rid, v in db.items():  # mark closed only if its board was fetched successfully this run
+        s, c = rid.split(":")[0], rid.split(":")[1]
+        if rid not in seen and (s, c) not in ok_sources and not v.get("closed"):
+            v["closed"], v["closed_at"] = True, now
+    JOBS.parent.mkdir(exist_ok=True); JOBS.write_text(json.dumps(db, indent=1))
+    st = dict(last_success=now, source_errors=errors, new_jobs=new, total=len(db), open=sum(not v["closed"] for v in db.values()),
+              next_run_note="Scheduled every 30 minutes by GitHub Actions (best-effort timing)")
+    STATUS.write_text(json.dumps(st, indent=1)); return st
+
+if __name__ == "__main__":
+    st = run(); print(json.dumps(st, indent=1))
+    sys.exit(0 if len(st["source_errors"]) < sum(len(v) for v in json.loads((ROOT/"companies.json").read_text()).values()) else 1)
