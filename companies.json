@@ -24,24 +24,36 @@
   "newrelic",
   "pagerduty",
   "zscaler",
-  "toast"
+  "toast",
+  "slice",
+  "zenoti",
+  "anthropic",
+  "scaleai",
+  "vercel"
  ],
  "lever": [
   "meesho",
   "cred",
   "paytm",
-  "upgrad"
+  "upgrad",
+  "zeta"
  ],
  "ashby": [
   "notion",
   "ramp",
   "openai",
   "linear",
-  "supabase"
+  "supabase",
+  "navi",
+  "cohere",
+  "perplexity"
  ],
  "workable": [],
  "recruitee": [],
- "smartrecruiters": [],
+ "smartrecruiters": [
+  "whatfix",
+  "glean"
+ ],
  "adzuna": [
   "software engineer,Hyderabad",
   "software engineer,Bangalore",
