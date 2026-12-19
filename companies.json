@@ -29,14 +29,34 @@
   "zenoti",
   "anthropic",
   "scaleai",
-  "vercel"
+  "vercel",
+  "block",
+  "mixpanel",
+  "launchdarkly",
+  "sumologic",
+  "netskope",
+  "glance",
+  "inmobi",
+  "druva",
+  "purestorage",
+  "commvault",
+  "observeai",
+  "couchbaseinc",
+  "jfrog",
+  "harnessinc",
+  "fastly",
+  "duolingo",
+  "highradius",
+  "turing",
+  "fivetran"
  ],
  "lever": [
   "meesho",
   "cred",
   "paytm",
   "upgrad",
-  "zeta"
+  "zeta",
+  "mindtickle"
  ],
  "ashby": [
   "notion",
@@ -46,13 +66,27 @@
   "supabase",
   "navi",
   "cohere",
-  "perplexity"
+  "perplexity",
+  "amplitude",
+  "tekion",
+  "sarvam",
+  "atlan",
+  "temporal",
+  "redis",
+  "zapier",
+  "writer"
  ],
  "workable": [],
  "recruitee": [],
  "smartrecruiters": [
   "whatfix",
-  "glean"
+  "glean",
+  "cars24",
+  "upstox",
+  "freecharge",
+  "unacademy",
+  "grab",
+  "lendingkart"
  ],
  "adzuna": [
   "software engineer,Hyderabad",
