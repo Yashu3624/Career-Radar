@@ -9510,8 +9510,8 @@
   "source": "Greenhouse (company board)",
   "dedupe": "381b41b3f14bbb3d",
   "first_seen": "2026-12-19T12:37:31.998205+00:00",
-  "closed": false,
-  "closed_at": null,
+  "closed": true,
+  "closed_at": "2026-12-19T16:06:38.685068+00:00",
   "hidden": false
  },
  "greenhouse:jfrog:8420234": {
@@ -9559,7 +9559,7 @@
   "first_seen": "2026-12-19T12:37:31.998205+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "greenhouse:highradius:7734235003": {
   "job_id": "7734268003",
@@ -9600,8 +9600,8 @@
   "source": "Greenhouse (company board)",
   "dedupe": "cfd1150a26c23590",
   "first_seen": "2026-12-19T12:37:31.998205+00:00",
-  "closed": false,
-  "closed_at": null,
+  "closed": true,
+  "closed_at": "2026-12-19T16:06:38.685068+00:00",
   "hidden": false
  },
  "greenhouse:highradius:7601743003": {
@@ -9634,8 +9634,8 @@
   "source": "Greenhouse (company board)",
   "dedupe": "f27f14a8171d2553",
   "first_seen": "2026-12-19T12:37:31.998205+00:00",
-  "closed": false,
-  "closed_at": null,
+  "closed": true,
+  "closed_at": "2026-12-19T16:06:38.685068+00:00",
   "hidden": false
  },
  "greenhouse:highradius:7565703003": {
@@ -9668,8 +9668,8 @@
   "source": "Greenhouse (company board)",
   "dedupe": "4f92edd2578308eb",
   "first_seen": "2026-12-19T12:37:31.998205+00:00",
-  "closed": false,
-  "closed_at": null,
+  "closed": true,
+  "closed_at": "2026-12-19T16:06:38.685068+00:00",
   "hidden": false
  },
  "greenhouse:highradius:7705552003": {
@@ -9704,7 +9704,7 @@
   "first_seen": "2026-12-19T12:37:31.998205+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "greenhouse:fivetran:7798462003": {
   "job_id": "7798462003",
@@ -9755,8 +9755,8 @@
   "source": "Greenhouse (company board)",
   "dedupe": "51d6bed37659adb1",
   "first_seen": "2026-12-19T12:37:31.998205+00:00",
-  "closed": false,
-  "closed_at": null,
+  "closed": true,
+  "closed_at": "2026-12-19T16:06:38.685068+00:00",
   "hidden": false
  },
  "greenhouse:fivetran:8201478003": {
@@ -9793,7 +9793,7 @@
   "first_seen": "2026-12-19T12:37:31.998205+00:00",
   "closed": false,
   "closed_at": null,
-  "hidden": false
+  "hidden": true
  },
  "lever:mindtickle:166a3fea-6a19-48da-9a7d-bbff7d3c2f95": {
   "job_id": "166a3fea-6a19-48da-9a7d-bbff7d3c2f95",
