@@ -1,5 +1,5 @@
 {
- "last_success": "2026-12-23T02:39:20.856936+00:00",
+ "last_success": "2026-12-23T09:16:10.112710+00:00",
  "source_errors": [
   {
    "source": "lever",
@@ -7,8 +7,8 @@
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "new_jobs": 0,
- "total": 213,
- "open": 175,
+ "new_jobs": 1,
+ "total": 214,
+ "open": 174,
  "next_run_note": "Scheduled every 30 minutes by GitHub Actions (best-effort timing)"
 }
