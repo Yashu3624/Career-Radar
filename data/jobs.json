@@ -10452,5 +10452,53 @@
   "closed": false,
   "closed_at": null,
   "hidden": false
+ },
+ "ashby:sarvam:3311324f-d48a-44f1-9993-d26d837d43f8": {
+  "job_id": "3311324f-d48a-44f1-9993-d26d837d43f8",
+  "company": "Sarvam",
+  "title": "Software Development Engineer 3, Enterprise Platform",
+  "location": "Bengaluru",
+  "work_mode": "Not Disclosed",
+  "experience": "5+ years",
+  "salary": "Not Disclosed",
+  "posted": "2026-12-30T09:26:33.727+00:00",
+  "description": "ABOUT SARVAM\n\nSarvam is building a full-stack AI platform for India: our own models, the infrastructure they run on, and the products people use every day. We work with large enterprises and public institutions, and are backed by Lightspeed, Peak XV and Khosla Ventures.\n\n\n\nABOUT THE ROLE\n\nLarge enterprises and public institutions want AI that is secure, reliable and under their control. On the Enterprise Platform team, you\u2019ll build the platform that makes that possible.\n\nThe same products have to run in our cloud and inside customers\u2019 own data centres, sometimes with no internet access. That makes distributed systems, upgrades, recovery and security much harder problems, and solving them well is the core of this role.\n\nYou\u2019ll work across backend services, infrastructure and the web console, and you\u2019ll shape the design of a platform that is still early. You don\u2019t need to have built this kind of platform before. We care more about solid fundamentals, good judgement and the ability to pick up new areas quickly.\n\n\n\nWHAT YOU\u2019LL DO\n\n - Set the technical direction for your area, lead its design, and raise the bar through code reviews and mentoring.\n\n - Design, build and own distributed backend services and APIs, from the first design through to production.\n\n - Make complex AI products simple to install, upgrade and recover, wherever they run.\n\n - Build for failure: safe rollouts, backward-compatible changes, backups, and clear errors when something goes wrong.\n\n - Add the metrics, logs and automated tests that let us find problems before customers do.\n\n - Build security in from the start, including access control, secrets, encryption and audit trails.\n\n - Work with product, model and infrastructure teams to agree on clear contracts for how their services are packaged and run.\n\n - Join customer-facing engineers on hard technical problems, and turn what you learn into product improvements.\n\n\n\nWHAT WE\u2019RE LOOKING FOR\n\n - 5+ years of software engineering experience, with systems you have designed, shipped and supported in production.\n\n - Experience leading a technical design that other engineers built on.\n\n - Strong coding skills in at least one of Go, Python, Java, TypeScript or a similar language, and willingness to work in others.\n\n - Good grasp of distributed systems, API design, data modelling and concurrency.\n\n - Working knowledge of Linux, networking and containers, and some experience running services on Kubernetes or a major cloud platform.\n\n - Experience with a relational database such as Postgres, and with caches, queues or object storage.\n\n - Strong debugging skills across the stack, including in systems you didn\u2019t write.\n\n - A record of owning ambiguous problems end to end and making sensible trade-offs between speed and reliability.\n\n - Clear written and spoken communication with engineers, product teams and customers.\n\n\n\nBONUS POINTS\n\nNone of these are required. Any one of them is a plus.\n\n - You\u2019ve shipped software that customers run themselves, on-premise or in their own cloud.\n\n - You\u2019ve worked with Helm, Terraform, Kubernetes operators, CI/CD or release engineering.\n\n - You\u2019ve built developer tools, command-line tools or internal platforms.\n\n - You\u2019ve built web interfaces with React and TypeScript.\n\n - You\u2019ve worked in a security-sensitive or regulated setting, or run AI models in production.\n\n - You\u2019ve contributed to open source.\n\n\n\nWHY SARVAM\n\n - You\u2019ll join while the platform is still early, so your decisions will shape how it works for years.\n\n - You\u2019ll own problems end to end, from the design to how it runs for real customers.\n\n - You\u2019ll work alongside the people who train our models and build our products.\n\n - Your work will help public institutions and large businesses across India use AI on their own infrastructure.\n\n - We use AI heavily in how we build, and expect you to help us get better at it.",
+  "required_skills": [
+   "Go",
+   "Java",
+   "Kubernetes",
+   "Linux",
+   "PostgreSQL",
+   "Python",
+   "TypeScript"
+  ],
+  "matching_skills": [
+   "CI/CD",
+   "Java",
+   "Linux",
+   "PostgreSQL",
+   "Python",
+   "React",
+   "TypeScript"
+  ],
+  "missing_required": [
+   "Go",
+   "Kubernetes"
+  ],
+  "missing_preferred": [
+   "Kubernetes",
+   "Terraform"
+  ],
+  "score": 70,
+  "band": "Strong",
+  "why": "stretch role: asks 5+ years but your skills match strongly; matches required skills: Java, Linux, PostgreSQL, Python, TypeScript; in preferred city (Bengaluru)",
+  "deadline": "Not Disclosed",
+  "url": "https://jobs.ashbyhq.com/sarvam/3311324f-d48a-44f1-9993-d26d837d43f8",
+  "source": "Ashby (company board)",
+  "dedupe": "b63bc989a8cc0559",
+  "first_seen": "2026-12-30T15:22:20.910480+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
  }
 }

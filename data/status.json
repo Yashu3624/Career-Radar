@@ -1,5 +1,5 @@
 {
- "last_success": "2026-12-30T07:25:59.055643+00:00",
+ "last_success": "2026-12-30T15:22:20.910480+00:00",
  "source_errors": [
   {
    "source": "lever",
@@ -8,7 +8,7 @@
   }
  ],
  "new_jobs": 1,
- "total": 216,
- "open": 173,
+ "total": 217,
+ "open": 174,
  "next_run_note": "Scheduled every 30 minutes by GitHub Actions (best-effort timing)"
 }
