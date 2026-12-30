@@ -9315,14 +9315,14 @@
   "hidden": false
  },
  "greenhouse:purestorage:8330285": {
-  "job_id": "8330275",
+  "job_id": "8330285",
   "company": "Everpure",
   "title": "ServiceNow Platform Support",
   "location": "Bangalore, India",
   "work_mode": "On-site",
   "experience": "Not Disclosed",
   "salary": "Not Disclosed",
-  "posted": "2026-11-03T23:38:36-05:00",
+  "posted": "2026-11-03T23:38:21-05:00",
   "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of work\u2014work that changes the world\u2014is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us. THE ROLE As a ServiceNow Platform Support Specialist, you will ensure the seamless performance, reliability, and continuous improvement of Everpure\u2019s enterprise ServiceNow ecosystem . You will own the technical resolution of complex L2 incidents and deliver essential run-the-business enhancements that keep our global operations moving at speed. Collaborating closely with cross-functional IT groups, business stakeholders, and core engineering squads, this role serves as the critical bridge between frontline support and long-term platform evolution. WHAT YOU'LL DO Deliver End-to-End L2 Resolution: Drive prompt investigation, troubleshooting, and end-to-end resolution of escalated incidents across ServiceNow modules (including ITSM, HRSD, CMDB, and CSM) and critical enterprise integrations (such as Workday and SAP) to maximize platform uptime and user satisfaction. Ship Run-the-Business Enhancements: Develop, configure, and release high-impact platform enhancements and keep-the-lights-on updates within our agile scrum framework, aligning continuous delivery to organizational standards. Proactive Problem & Trend Analysis: Analyze recurring platform incidents and operational data to pinpoint root causes, partnering with L3 engineering teams to eliminate bottlenecks, strengthen platform health, and drive preventative solutions. Knowledge Enablement & Process Optimization: Partner with cross-functional teams during project handoffs to author clear technical guides, knowledge base articles, and operational SOPs that elevate first-contact resolution for tier-one support. Operational Readiness & Critical Response: Participate in scheduled on-call rotations to rapidly mitigate critical, business-impacting operational incidents outside standard hours. WHAT YOU BRING ServiceNow Administration & Platform Expertise: Certified System Administrator (CSA) credential with proven proficiency in configuring core ServiceNow workflows, managing platform security, building custom reporting dashboards, and maintaining enterprise system health. Technical Diagnostics & Integration Acumen: Strong technical troubleshooting capabilities with the ability to read and analyze JavaScript, evaluate enterprise APIs, and identify issues spanning system integrations and data workflows. Collaborative & Structured Problem-Solving: Demonstrated skill in applying structured diagnostic frameworks (such as root-cause analysis) in agile environments, combined with clear, empathetic communication when translating technical solutions to business partners. Workplace Presence: We are primarily an in-office environment and therefore, you will be expected to work from the Bangalore office in compliance with Everpure\u2019s policies, unless you are on PTO, or work travel, or other approved leave . WHAT YOU CAN EXPECT FROM US: Innovation : We celebrate those who think critically, like a challenge, and aspire to be trailblazers. Growth : We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology\u2122, Fortune's Best Workplaces in the Bay Area\u2122, and certified as a Great Place to Work\u00ae! Team : We build each other up and set aside ego for the greater good. And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out http://benefits.everpuredata.com/ for more information. ACCOMMODATIONS AND ACCESSIBILITY: Candidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at TA-Ops@purestorage.com if you\u2019re invited to an interview. OUR COMMITMENT TO A STRONG AND INCLUSIVE TEAM: We\u2019re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn\u2019t just accepted but embraced. That\u2019s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership. Everpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire. Join us and bring your best. Bring your bold. Pure and simple.",
   "required_skills": [
    "JavaScript"
@@ -9336,7 +9336,7 @@
   "band": "Strong",
   "why": "matches required skills: JavaScript; in preferred city (Bangalore)",
   "deadline": "Not Disclosed",
-  "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330275",
+  "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330285",
   "source": "Greenhouse (company board)",
   "dedupe": "5c0f4eab0489809e",
   "first_seen": "2026-12-19T12:37:31.998205+00:00",
@@ -9376,8 +9376,8 @@
   "source": "Greenhouse (company board)",
   "dedupe": "8c479c316fc35068",
   "first_seen": "2026-12-19T12:37:31.998205+00:00",
-  "closed": false,
-  "closed_at": null,
+  "closed": true,
+  "closed_at": "2026-12-30T07:25:59.055643+00:00",
   "hidden": false
  },
  "greenhouse:commvault:5349251008": {
@@ -10412,5 +10412,45 @@
   "closed": false,
   "closed_at": null,
   "hidden": true
+ },
+ "greenhouse:zscaler:5321995007": {
+  "job_id": "5321995007",
+  "company": "Zscaler",
+  "title": "Implementation Engineer, SecOps (Exposure Management)",
+  "location": "Bangalore, IND",
+  "work_mode": "On-site",
+  "experience": "3-5 years",
+  "salary": "Not Disclosed",
+  "posted": "2026-12-30T00:21:05-05:00",
+  "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. Role We are looking for an Implementation Engineer for our SecOps Exposure Management (Unified Vulnerability Management \u2013 UVM) solution to join our team. This is an on-site role in Bangalore, India (Bagmane Tech Park), reporting to the Manager, Professional Services in the Professional Services Implementation Hub department. You will join a centralized Center of Technical Excellence, partnering with global Solution Architects and Consultants across APJ, EMEA, and the Americas to design, build, and validate the data ingestion, normalization, and customization layers that curate telemetry from security and business tools. Seated desk-side alongside our SecOps Exposure Management R&D, Tiger Teams, and Data Security Support Center of Excellence (CoE), you will bridge post-sales delivery and product engineering to accelerate customer time-to-value and harden platform scalability. What you\u2019ll do (Role Expectations) Deploy third-party data connectors and ingestion pipelines (Wiz, Qualys, CrowdStrike, Tenable, Intune, AnySource SQS/S3) with asset deduplication and normalization logic across enterprise tenants Build Exposure Management's customization layer using Python scripts, advanced SQL/CEL transformations, custom queries, and executive reporting dashboards aligned to validated customer designs Execute Sandbox/Staging validation, integration QA, platform upgrades, and client User Acceptance Testing (UAT) prior to final sign-off while managing tickets via Jira/Salesforce under DoR/DoD gates Leverage AI tools (such as AI Mapping Genie and Connector Dev Copilot) to accelerate data mapping, script generation, and daily troubleshooting workflows Architect complex ingestion workflows, drive real-time escalation triage with Bangalore R&D, and codify reusable deployment runbooks to mentor peers and inform product enhancements Who You Are (Success Profile) You thrive in ambiguity, turning complex customer data challenges into repeatable, scalable engineering patterns. You act like an owner with a bias for action, upholding high quality standards across hands-on scripting and architectural problem-solving. You are a problem-solver who partners desk-side with R&D to isolate root causes and solve hard data-mapping challenges. You are a high-trust collaborator who gives and receives candid, respectful feedback to ensure seamless global handoffs. You are a learner with a growth mindset who integrates AI-driven automation to continuously elevate team velocity. What We\u2019re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and demonstrated curiosity in leveraging AI-driven tools to optimize data transformation, scripting, and troubleshooting workflows 3-5 years of practical experience in technical implementation, data integration, ETL engineering, professional services, or a related technical field Strong hands-on proficiency in Python or JavaScript, data modeling, ETL/data mapping pipelines, REST APIs, and advanced SQL Practical experience with enterprise ITSM/CMDB data schemas (especially ServiceNow CMDB) or security and vulnerability data ingestion Excellent verbal and written English communication skills with flexibility to collaborate across global time zones (Shift 1: 08:00\u201317:00 IST or Shift 2: 13:00\u201322:00 IST) What Will Make You Stand Out (Preferred Qualifications) Demonstrate a proven ability to leverage AI technologies and workflows to drive measurable operational efficiency Hands-on experience deploying cybersecurity and exposure management platforms such as Qualys, Wiz, CrowdStrike, Tenable, Prisma Cloud, or SIEM/SOAR tools, alongside deep familiarity with ServiceNow CMDB, ITIL workflows, bidirectional APIs, and public cloud fundamentals (AWS, Azure, GCP, S3/SQS) Experience in a global Center of Excellence (CoE) or Professional Services hub using Jira and Salesforce PSA workflows, backed by a Bachelor's degree in CS, IT, or a related technical field #LI-HG1 #LI-Hybrid At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure. Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including: Various health plans Time off plans for vacation and sick time Parental leave options Retirement options Education reimbursement In-office perks, and more! Learn more about Zscaler's hybrid working model and benefits here . By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines. Zscaler is committed to pro",
+  "required_skills": [
+   "JavaScript",
+   "Python",
+   "REST APIs",
+   "SQL"
+  ],
+  "matching_skills": [
+   "AWS",
+   "JavaScript",
+   "Python",
+   "REST APIs",
+   "SQL"
+  ],
+  "missing_required": [],
+  "missing_preferred": [
+   "Azure",
+   "GCP"
+  ],
+  "score": 75,
+  "band": "Strong",
+  "why": "matches required skills: JavaScript, Python, REST APIs, SQL; experience ask (3-5 years) fits; in preferred city (Bangalore)",
+  "deadline": "Not Disclosed",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321995007",
+  "source": "Greenhouse (company board)",
+  "dedupe": "38565b94c5ac6993",
+  "first_seen": "2026-12-30T07:25:59.055643+00:00",
+  "closed": false,
+  "closed_at": null,
+  "hidden": false
  }
 }
